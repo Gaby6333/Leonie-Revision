@@ -47,34 +47,42 @@ function accueil() {
   const scoreEcriture = compterReussites("ecriture", ecriture.length);
 
   afficher(`
-    <h1>Salut Léonie 👋</h1>
-    <p>Par où tu veux commencer ? Si tu ne sais pas, fais les sections dans l'ordre.</p>
+    <div class="accueil-haut">
+      <h1>Salut Léonie 👋</h1>
+      <p>Par où tu veux commencer ? Si tu ne sais pas, fais les sections dans l'ordre.</p>
+    </div>
 
-    <a class="tuile jaune" href="#fiches">
-      <b>📚 Les fiches</b>
+    <a class="tuile v1" href="#fiches">
+      <div class="icone">📚</div>
+      <b>Les fiches</b>
       <span>Comprendre Épicure, les stoïciens et la méthode</span>
     </a>
-    <a class="tuile" href="#situations/0">
+    <a class="tuile v2" href="#situations/0">
+      <div class="icone">🎭</div>
       <span class="score">${scoreSituations}/${situations.length}</span>
-      <b>🎭 Mises en situation</b>
+      <b>Mises en situation</b>
       <span>Que dirait Épicure ? Que dirait Épictète ?</span>
     </a>
-    <a class="tuile bleue" href="#quidit/0">
+    <a class="tuile v3" href="#quidit/0">
+      <div class="icone">⚖️</div>
       <span class="score">${scoreQuiDit}/${quiDit.length}</span>
-      <b>⚖️ Qui dit quoi ?</b>
+      <b>Qui dit quoi ?</b>
       <span>Épicure, les stoïciens ou les deux</span>
     </a>
-    <a class="tuile verte" href="#idees">
-      <b>💡 Banque d'idées</b>
+    <a class="tuile v4" href="#idees">
+      <div class="icone">💡</div>
+      <b>Banque d'idées</b>
       <span>Quoi mettre dans ta dissert, sujet par sujet</span>
     </a>
-    <a class="tuile rose" href="#sujets">
-      <b>✍️ Bâtir sa dissertation</b>
+    <a class="tuile v5" href="#sujets">
+      <div class="icone">✍️</div>
+      <b>Bâtir sa dissertation</b>
       <span>Construire les paragraphes étape par étape</span>
     </a>
-    <a class="tuile grise" href="#ecriture/0">
+    <a class="tuile v6" href="#ecriture/0">
+      <div class="icone">🖊️</div>
       <span class="score">${scoreEcriture}/${ecriture.length}</span>
-      <b>🖊️ Bien écrire</b>
+      <b>Bien écrire</b>
       <span>Clarté, liens, citations, exemples</span>
     </a>
   `);
@@ -84,7 +92,7 @@ function listeFiches() {
   let html = `<a class="retour" href="#">← Accueil</a><h1>📚 Les fiches</h1>`;
   for (let i = 0; i < fiches.length; i++) {
     html += `
-      <a class="tuile ${fiches[i].couleur}" href="#fiche/${i}">
+      <a class="tuile simple" href="#fiche/${i}">
         <b>${fiches[i].titre}</b>
         <span>${fiches[i].resume}</span>
       </a>`;
@@ -247,7 +255,7 @@ function listeIdees() {
   let html = `<a class="retour" href="#">← Accueil</a><h1>💡 Banque d'idées</h1>`;
   html += `<p>Pour chaque sujet possible, voici les idées que tu peux utiliser dans tes paragraphes.</p>`;
   for (let i = 0; i < idees.length; i++) {
-    html += `<a class="tuile verte" href="#idee/${i}"><b>${idees[i].sujet}</b></a>`;
+    html += `<a class="tuile simple" href="#idee/${i}"><b>${idees[i].sujet}</b></a>`;
   }
   afficher(html);
 }
@@ -277,7 +285,7 @@ function listeSujets() {
   let html = `<a class="retour" href="#">← Accueil</a><h1>✍️ Bâtir sa dissertation</h1>`;
   html += `<p>Choisis un sujet. Tu vas voir une introduction modèle, puis construire les paragraphes en choisissant les bonnes idées.</p>`;
   for (let i = 0; i < sujets.length; i++) {
-    html += `<a class="tuile rose" href="#sujet/${i}"><b>${sujets[i].titre}</b><span>${sujets[i].etapes.length} étapes</span></a>`;
+    html += `<a class="tuile simple" href="#sujet/${i}"><b>${sujets[i].titre}</b><span>${sujets[i].etapes.length} étapes</span></a>`;
   }
   afficher(html);
 }
