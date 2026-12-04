@@ -1,0 +1,329 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #f7f3ec;
+  color: #2b2d42;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+header {
+  background: #3d405b;
+  color: white;
+  padding: 14px 18px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+  display: block;
+}
+
+.sous-titre {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 16px 16px 60px;
+}
+
+h1 {
+  font-size: 24px;
+  margin: 8px 0 12px;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 24px 0 8px;
+}
+
+h3 {
+  font-size: 17px;
+  margin: 18px 0 6px;
+}
+
+.retour {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #3d405b;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.tuile {
+  display: block;
+  background: white;
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin-bottom: 12px;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border-left: 6px solid #e07a5f;
+}
+
+.tuile b {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 2px;
+}
+
+.tuile span {
+  font-size: 14px;
+  color: #666;
+}
+
+.tuile .score {
+  float: right;
+  font-size: 13px;
+  background: #f2e8cf;
+  padding: 2px 8px;
+  border-radius: 10px;
+  color: #3d405b;
+}
+
+.tuile.verte { border-left-color: #81b29a; }
+.tuile.bleue { border-left-color: #3d405b; }
+.tuile.jaune { border-left-color: #f2cc8f; }
+.tuile.rose { border-left-color: #d88c9a; }
+.tuile.grise { border-left-color: #999; }
+
+.carte {
+  background: white;
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.carte p:first-child {
+  margin-top: 0;
+}
+
+.carte p:last-child {
+  margin-bottom: 0;
+}
+
+.citation {
+  border-left: 4px solid #f2cc8f;
+  padding: 6px 12px;
+  margin: 10px 0;
+  font-style: italic;
+  background: #fffaf0;
+}
+
+.citation small {
+  display: block;
+  font-style: normal;
+  color: #777;
+  margin-top: 4px;
+}
+
+.argument {
+  background: #eef4f1;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin: 10px 0;
+  font-size: 15px;
+}
+
+.argument .conclusion {
+  border-top: 1px dashed #81b29a;
+  margin-top: 6px;
+  padding-top: 6px;
+  font-weight: 600;
+}
+
+.contexte {
+  background: #f2e8cf;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+.question {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.choix {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: inherit;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.choix.bon {
+  border-color: #81b29a;
+  background: #e6f2ec;
+}
+
+.choix.mauvais {
+  border-color: #e07a5f;
+  background: #fbe9e4;
+}
+
+.choix .pourquoi {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+  color: #444;
+}
+
+.choix:disabled {
+  cursor: default;
+}
+
+.choix.pale {
+  opacity: 0.85;
+}
+
+.dissert {
+  background: #3d405b;
+  color: white;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 14px 0;
+}
+
+.dissert b {
+  color: #f2cc8f;
+}
+
+.retenir {
+  background: #e6f2ec;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin: 14px 0;
+}
+
+.bouton {
+  display: block;
+  width: 100%;
+  background: #e07a5f;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 17px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  font-family: inherit;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+.bouton.secondaire {
+  background: #3d405b;
+}
+
+.progression {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.barre {
+  height: 6px;
+  background: #e5ded0;
+  border-radius: 3px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.barre div {
+  height: 100%;
+  background: #81b29a;
+}
+
+.etiquette {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 2px 8px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+}
+
+.etiquette.epicure { background: #f9dcc4; color: #8a3b1f; }
+.etiquette.stoiciens { background: #d4e4f7; color: #1f3b6b; }
+.etiquette.critique { background: #f3d1d8; color: #7a2236; }
+.etiquette.exemple { background: #dff0e5; color: #1f5a3a; }
+.etiquette.intro { background: #eee; color: #444; }
+
+.modele span {
+  border-radius: 4px;
+  padding: 1px 2px;
+}
+
+.m-these { background: #f9dcc4; }
+.m-explication { background: #d4e4f7; }
+.m-argument { background: #dff0e5; }
+.m-exemple { background: #f2e8cf; }
+.m-lien { background: #f3d1d8; }
+
+.legende {
+  font-size: 13px;
+  margin: 8px 0 14px;
+}
+
+.legende span {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin: 2px 4px 2px 0;
+}
+
+.fin {
+  text-align: center;
+  font-size: 22px;
+  margin: 20px 0;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 4px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+td, th {
+  border-bottom: 1px solid #eee;
+  padding: 8px 6px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #f2e8cf;
+}
