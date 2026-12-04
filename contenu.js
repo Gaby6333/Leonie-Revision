@@ -26,7 +26,7 @@ const fiches = [
           <li>Nos confusions et croyances irrationnelles</li>
           <li>Les <b>prénotions</b> (notions primitives) : elles nous aident à comprendre le monde, mais elles peuvent aussi déformer ce que nos sens nous donnent.</li>
         </ul>
-        <div class="retenir">💡 <b>Exemple pour ta dissert :</b> un bâton dans l'eau a l'air cassé. Ma vue ne se trompe pas : elle me montre exactement ce qu'elle reçoit. C'est moi qui me trompe si je juge que le bâton est vraiment cassé.</div>`
+        <div class="retenir"><b>Exemple pour ta dissert :</b> un bâton dans l'eau a l'air cassé. Ma vue ne se trompe pas : elle me montre exactement ce qu'elle reçoit. C'est moi qui me trompe si je juge que le bâton est vraiment cassé.</div>`
       },
       {
         titre: "La physique : seulement des atomes et du vide (matérialisme)",
@@ -51,7 +51,7 @@ const fiches = [
         titre: "Le lien entre la physique et l'éthique",
         html: `<p>Si seuls les atomes et le vide existent, alors le bien et le mal ne peuvent être que dans ce qu'on <b>ressent</b> : le plaisir et la douleur.</p>
         <p>Lucrèce (un disciple d'Épicure) l'explique avec les atomes : le miel goûte bon parce qu'il est fait d'atomes <b>lisses et ronds</b>, et une boisson amère est faite d'atomes <b>crochus</b> qui déchirent la chair.</p>
-        <div class="retenir">💡 C'est un bon lien à faire en dissertation : la physique d'Épicure (tout est matière) explique pourquoi son éthique est basée sur la sensation (plaisir et douleur).</div>`
+        <div class="retenir">C'est un bon lien à faire en dissertation : la physique d'Épicure (tout est matière) explique pourquoi son éthique est basée sur la sensation (plaisir et douleur).</div>`
       }
     ]
   },
@@ -147,7 +147,7 @@ const fiches = [
           <li><b>Infinis</b> : impossibles à combler complètement (ex. : être riche, célèbre).</li>
           <li><b>En mouvement</b> : ils créent d'autres désirs, donc toujours plus d'insatisfaction que de plaisir.</li>
         </ul>
-        <div class="retenir">💡 <b>Résumé de la vie bonne selon Épicure :</b> ne pas souffrir inutilement, éviter l'excès des faux plaisirs et limiter ses désirs.</div>`
+        <div class="retenir"><b>Résumé de la vie bonne selon Épicure :</b> ne pas souffrir inutilement, éviter l'excès des faux plaisirs et limiter ses désirs.</div>`
       },
       {
         titre: "Les critiques d'Épicure",
@@ -187,7 +187,7 @@ const fiches = [
           <li><b>Déterminisme</b> : tout ce qui arrive est causé par un événement précédent. Chaque événement a sa cause et sa raison.</li>
           <li><b>Fatalisme</b> : il est impossible de changer ce qui arrive (notre destin). Le cosmos meurt et renaît, et à chaque cycle tout se reproduit exactement pareil.</li>
         </ul>
-        <div class="retenir">💡 <b>Grosse différence avec Épicure :</b> pour Épicure, le monde est fait d'atomes, sans but, et les dieux ne s'occupent pas de nous. Pour les stoïciens, le monde est un être rationnel avec un plan, et tout ce qui arrive a une raison.</div>`
+        <div class="retenir"><b>Grosse différence avec Épicure :</b> pour Épicure, le monde est fait d'atomes, sans but, et les dieux ne s'occupent pas de nous. Pour les stoïciens, le monde est un être rationnel avec un plan, et tout ce qui arrive a une raison.</div>`
       },
       {
         titre: "La connaissance : ce qu'on contrôle et ce qu'on ne contrôle pas",
@@ -260,7 +260,7 @@ const fiches = [
           <li><b>IV. Se reconnaître comme partie du Tout</b> : je suis une petite partie du cosmos.</li>
         </ul>
         <p>Et surtout : la philosophie se prouve par les <b>actions</b>, pas par les belles paroles. Les brebis ne montrent pas au berger combien elles ont mangé, elles produisent de la laine et du lait (Épictète).</p>
-        <div class="retenir">💡 <b>Souffrance selon les stoïciens :</b> accepter celle qu'on ne contrôle pas et se débarrasser de celle qui vient de nos opinions.<br><b>Bonheur :</b> ne pas chercher à changer ce qui est hors de notre contrôle, mais apprendre à s'y ajuster.</div>`
+        <div class="retenir"><b>Souffrance selon les stoïciens :</b> accepter celle qu'on ne contrôle pas et se débarrasser de celle qui vient de nos opinions.<br><b>Bonheur :</b> ne pas chercher à changer ce qui est hors de notre contrôle, mais apprendre à s'y ajuster.</div>`
       },
       {
         titre: "Les critiques des stoïciens",
@@ -315,7 +315,7 @@ const fiches = [
           <li>« Qui est riche ? Celui qui se suffit à lui-même. »</li>
         </ul>
         <p><b>La souffrance</b> : il faut s'entraîner à l'endurer. <b>La mort</b> : elle est naturelle.</p>
-        <div class="retenir">💡 Les stoïciens viennent des cyniques (Zénon était l'élève de Cratès). Ils gardent l'idée de vivre selon la nature et l'indifférence aux biens extérieurs.</div>`
+        <div class="retenir">Les stoïciens viennent des cyniques (Zénon était l'élève de Cratès). Ils gardent l'idée de vivre selon la nature et l'indifférence aux biens extérieurs.</div>`
       }
     ]
   },
@@ -360,7 +360,7 @@ const fiches = [
           <li><b>Réfuter</b> : présenter un argument contre une des deux positions, ou contre les deux.</li>
           <li><b>Appuyer</b> : présenter un argument original qui soutient une des deux positions.</li>
         </ul>
-        <div class="retenir">💡 Les critiques vues en classe (Angela Davis, Schopenhauer, le déterminisme et la justice...) sont parfaites pour ce paragraphe.</div>`
+        <div class="retenir">Les critiques vues en classe (Angela Davis, Schopenhauer, le déterminisme et la justice...) sont parfaites pour ce paragraphe.</div>`
       },
       {
         titre: "Les critères de correction",
