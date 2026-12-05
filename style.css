@@ -518,3 +518,15 @@ th {
 tr td:first-child {
   font-weight: 600;
 }
+
+.serie {
+  display: inline-block;
+  align-self: flex-start;
+  background: var(--lime);
+  color: var(--fonce);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-top: 4px;
+}

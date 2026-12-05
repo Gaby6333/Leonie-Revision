@@ -45,35 +45,53 @@ const iconeLivre = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" 
 const iconeBalance = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg>';
 const iconeAmpoule = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>';
 const iconeCrayon = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>';
+const iconeBulle = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>';
+const iconeLignes = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h13"/></svg>';
 const iconeFleche = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 
 function accueil() {
   const scoreSituations = compterReussites("situations", situations.length);
   const scoreQuiDit = compterReussites("quidit", quiDit.length);
   const scoreEcriture = compterReussites("ecriture", ecriture.length);
-  const pourcentage = Math.round((scoreSituations / situations.length) * 100);
+  const serie = compterSerie();
+  let texteSerie = "Commence ta série !";
+  if (serie > 0) {
+    texteSerie = serie + " jour" + (serie > 1 ? "s" : "") + " de suite";
+  }
+  let lienDefi = "#defi/0";
+  let titreDefi = "8 questions, 5 minutes";
+  let texteDefi = "Un mélange de situations, de « qui dit quoi » et d'écriture. Ça change chaque jour.";
+  if (defiFait(aujourdhui())) {
+    const score = compterReussites("defi-" + aujourdhui(), questionsDuJour().length);
+    lienDefi = "#findefi";
+    titreDefi = "Fait ! " + score + " / " + questionsDuJour().length;
+    texteDefi = "Bravo. Reviens demain pour un nouveau défi.";
+  }
 
   afficher(`
     <h1 class="grand-titre">Salut Léonie,<br>on <span class="surligne">révise</span> ?</h1>
 
     <div class="bento">
-      <a class="bloc large fonce" href="#situations/0">
+      <a class="bloc large fonce" href="${lienDefi}">
         <span class="bloc-haut">
-          <span class="petit-titre">À faire maintenant</span>
+          <span class="petit-titre">Défi du jour</span>
           ${iconeFleche}
         </span>
-        <b>Mises en situation</b>
-        <span class="bloc-texte">Que dirait Épicure à quelqu'un qui a peur de l'avion ?</span>
-        <span class="mini-barre"><span style="width:${pourcentage}%"></span></span>
-        <span class="bloc-texte">${scoreSituations} / ${situations.length} réussies</span>
+        <b>${titreDefi}</b>
+        <span class="bloc-texte">${texteDefi}</span>
+        <span class="serie">${texteSerie}</span>
       </a>
-      <a class="bloc menthe" href="#fiches">
-        ${iconeLivre}
-        <b>Fiches</b>
+      <a class="bloc menthe" href="#situations/0">
+        ${iconeBulle}
+        <span><b>Mises en situation</b><span class="bloc-score">${scoreSituations} / ${situations.length}</span></span>
       </a>
       <a class="bloc lime" href="#quidit/0">
         ${iconeBalance}
         <span><b>Qui dit quoi</b><span class="bloc-score">${scoreQuiDit} / ${quiDit.length}</span></span>
+      </a>
+      <a class="bloc blanc" href="#fiches">
+        ${iconeLivre}
+        <b>Fiches</b>
       </a>
       <a class="bloc blanc" href="#idees">
         ${iconeAmpoule}
@@ -83,9 +101,9 @@ function accueil() {
         ${iconeCrayon}
         <b>Bâtir sa dissert</b>
       </a>
-      <a class="bloc large pale ligne" href="#ecriture/0">
-        <b>Bien écrire</b>
-        <span class="bloc-score vert">${scoreEcriture} / ${ecriture.length}</span>
+      <a class="bloc pale" href="#ecriture/0">
+        ${iconeLignes}
+        <span><b>Bien écrire</b><span class="bloc-score vert">${scoreEcriture} / ${ecriture.length}</span></span>
       </a>
     </div>
   `);
@@ -119,7 +137,10 @@ function fiche(numero) {
 
 function question(options) {
   const item = options.item;
-  const choix = melanger(item.choix);
+  let choix = item.choix;
+  if (!item.fixe) {
+    choix = melanger(item.choix);
+  }
 
   let html = `<a class="retour" href="${options.retour}">← ${options.nomRetour}</a>`;
   html += `<h1>${options.titre}</h1>`;
@@ -199,7 +220,7 @@ function quiz(section, liste, numero, titre) {
 }
 
 function versQuestionQuiDit(item) {
-  const reponses = ["Épicure", "Stoïciens", "Les deux"];
+  const reponses = ["Épicure", "Stoïciens", "Les deux", "Aucun des deux"];
   const choix = [];
   for (const reponse of reponses) {
     choix.push({
@@ -211,7 +232,8 @@ function versQuestionQuiDit(item) {
   return {
     contexte: "« " + item.phrase + " »",
     question: "Qui dit ça ?",
-    choix: choix
+    choix: choix,
+    fixe: true
   };
 }
 
@@ -354,12 +376,115 @@ function modele(numero) {
   afficher(html);
 }
 
+function aujourdhui() {
+  const date = new Date();
+  return date.getFullYear() + "-" + (date.getMonth() + 1) + "-" + date.getDate();
+}
+
+function numeroDuJour() {
+  const date = new Date();
+  return Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000);
+}
+
+function questionsDuJour() {
+  const jour = numeroDuJour();
+  const liste = [];
+  for (let i = 0; i < 4; i++) {
+    liste.push(situations[(jour * 4 + i) % situations.length]);
+  }
+  for (let i = 0; i < 3; i++) {
+    liste.push(versQuestionQuiDit(quiDit[(jour * 3 + i) % quiDit.length]));
+  }
+  liste.push(ecriture[jour % ecriture.length]);
+  return liste;
+}
+
+function lireJoursFaits() {
+  const texte = localStorage.getItem("joursFaits");
+  if (texte) {
+    return JSON.parse(texte);
+  }
+  return [];
+}
+
+function defiFait(jour) {
+  return lireJoursFaits().includes(jour);
+}
+
+function compterSerie() {
+  const jours = lireJoursFaits();
+  const date = new Date();
+  if (!defiFait(aujourdhui())) {
+    date.setDate(date.getDate() - 1);
+  }
+  let serie = 0;
+  while (true) {
+    const jour = date.getFullYear() + "-" + (date.getMonth() + 1) + "-" + date.getDate();
+    if (!jours.includes(jour)) {
+      break;
+    }
+    serie++;
+    date.setDate(date.getDate() - 1);
+  }
+  return serie;
+}
+
+function defi(numero) {
+  const liste = questionsDuJour();
+  const dernier = numero + 1 >= liste.length;
+  question({
+    item: liste[numero],
+    numero: numero,
+    total: liste.length,
+    titre: "Défi du jour",
+    cle: "defi-" + aujourdhui() + "-" + numero,
+    retour: "#",
+    nomRetour: "Accueil",
+    suivant: dernier ? "#findefi" : "#defi/" + (numero + 1),
+    texteSuivant: dernier ? "Voir mon résultat" : "Question suivante →"
+  });
+}
+
+function finDefi() {
+  const jours = lireJoursFaits();
+  if (!jours.includes(aujourdhui())) {
+    jours.push(aujourdhui());
+    localStorage.setItem("joursFaits", JSON.stringify(jours));
+  }
+  const total = questionsDuJour().length;
+  const score = compterReussites("defi-" + aujourdhui(), total);
+  const serie = compterSerie();
+  let message = "Chaque jour compte. Relis les explications et reviens demain !";
+  if (score === total) {
+    message = "Parfait ! Tu es prête pour la dissert.";
+  } else if (score >= total * 0.7) {
+    message = "Très bien ! Encore un peu de pratique et ce sera parfait.";
+  }
+
+  afficher(`
+    <a class="retour" href="#">← Accueil</a>
+    <h1>Défi du jour</h1>
+    <div class="fin">${score} / ${total}</div>
+    <p style="text-align:center">${message}</p>
+    <div class="bloc large fonce" style="min-height:0;text-align:center;align-items:center">
+      <span class="petit-titre" style="color:var(--lime)">Ta série</span>
+      <b>${serie} jour${serie > 1 ? "s" : ""} de suite</b>
+    </div>
+    <a class="bouton secondaire" href="#defi/0">Revoir les questions</a>
+    <a class="bouton" href="#">Retour à l'accueil</a>
+  `);
+}
+
 function route() {
   const morceaux = location.hash.replace("#", "").split("/");
   const nom = morceaux[0];
   const numero = parseInt(morceaux[1]) || 0;
 
-  if (nom === "fiches") {
+  if (nom === "defi") {
+    defi(numero);
+  } else if (nom === "findefi") {
+    finDefi();
+  } else if (nom === "fiches") {
     listeFiches();
   } else if (nom === "fiche") {
     fiche(numero);

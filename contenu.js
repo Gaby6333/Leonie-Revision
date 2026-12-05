@@ -431,10 +431,10 @@ const situations = [
     contexte: "Maxime part en voyage dans deux semaines. Depuis qu'il a acheté son billet d'avion, il n'arrête pas de penser que l'avion pourrait s'écraser. Il dort mal et n'a même plus hâte de partir.",
     question: "Que dirait Épicure à Maxime ?",
     choix: [
-      { texte: "« Ta peur de la mort est irrationnelle : quand tu es là, la mort n'est pas là, et quand elle est là, tu n'es plus là pour la ressentir. »", bon: true, pourquoi: "Oui ! C'est le 2e remède du quadruple remède. L'âme est faite d'atomes qui se dispersent à la mort : il n'y a plus personne pour souffrir." },
-      { texte: "« Accepte que si l'avion tombe, c'est la volonté du cosmos. »", pourquoi: "Ça, c'est stoïcien. Pour Épicure, le monde n'a pas de volonté : ce sont juste des atomes et du vide." },
-      { texte: "« Profite de tous les plaisirs possibles avant de partir, au cas où. »", pourquoi: "Ça ressemble plus à Aristippe (hédonisme du moment présent). Épicure est un hédoniste modéré : il ne veut pas qu'on coure après tous les plaisirs." },
-      { texte: "« Prie les dieux pour qu'ils te protègent. »", pourquoi: "Non : pour Épicure, les dieux sont parfaitement heureux et indifférents aux humains. Ils n'interviennent pas dans nos vies." }
+      { texte: "« Ta peur porte sur un état que tu ne vivras jamais : là où est la mort, tu n'es plus là pour la sentir. »", bon: true, pourquoi: "Oui ! C'est le 2e remède. L'âme est faite d'atomes qui se dispersent à la mort : il ne reste personne pour souffrir." },
+      { texte: "« Ton âme survivra à ton corps, alors la mort n'est qu'un passage : il n'y a rien à craindre. »", pourquoi: "Piège : la conclusion ressemble à Épicure, mais pour lui l'âme est faite d'atomes et elle meurt avec le corps. C'est justement pour ça qu'il n'y a rien à craindre." },
+      { texte: "« L'heure de ta mort est déjà fixée : t'inquiéter ne changera rien à ce qui doit arriver. »", pourquoi: "C'est du fatalisme, une idée stoïcienne. Épicure, lui, pense que notre vie n'est pas décidée d'avance par le destin." },
+      { texte: "« Tu as raison de craindre la douleur d'un écrasement, mais pas la mort qui vient après. »", pourquoi: "Presque ! Mais Épicure ne dirait pas que cette crainte est justifiée : même une douleur intense est courte (4e remède). Il veut libérer Maxime de toute crainte inutile." }
     ],
     dissert: "Selon Épicure, craindre la mort est irrationnel. En effet, puisque l'âme est composée d'atomes qui se dispersent au moment de la mort, il ne reste plus personne pour ressentir quoi que ce soit. Ainsi, une personne qui a peur de prendre l'avion souffre maintenant pour un événement qui, s'il arrive, ne pourra jamais lui faire mal."
   },
@@ -442,10 +442,10 @@ const situations = [
     contexte: "Même situation : Maxime a peur que son avion s'écrase.",
     question: "Que dirait un stoïcien (comme Épictète) à Maxime ?",
     choix: [
-      { texte: "« Que l'avion tombe ou non ne dépend pas de toi. Ce qui dépend de toi, c'est ton jugement sur la situation. »", bon: true, pourquoi: "Exact ! Les stoïciens séparent ce qu'on contrôle (nos jugements, nos attitudes) de ce qu'on ne contrôle pas (les événements). Ce qui fait souffrir Maxime, c'est son opinion sur la mort, pas la mort elle-même." },
-      { texte: "« La mort n'est rien pour nous, car on ne la ressent pas. »", pourquoi: "C'est l'argument d'Épicure. Les stoïciens ne parlent pas de sensations, mais de destin et de contrôle." },
-      { texte: "« Annule ton voyage, ça ne vaut pas la peine de stresser. »", pourquoi: "Non, ce serait laisser une fausse opinion décider pour lui. Le stoïcien travaille sur son jugement, pas sur l'événement." },
-      { texte: "« On ne peut pas savoir si la mort est un mal, alors sois indifférent. »", pourquoi: "C'est la position des sceptiques (Pyrrhon). Les stoïciens, eux, affirment que la mort fait partie de la volonté du cosmos." }
+      { texte: "« Que l'avion tombe ne dépend pas de toi ; ce qui dépend de toi, c'est le jugement que tu portes sur la mort. »", bon: true, pourquoi: "Exact. Les stoïciens séparent ce qu'on contrôle (nos jugements) de ce qu'on ne contrôle pas (les événements). Ce qui trouble Maxime, c'est son opinion sur la mort." },
+      { texte: "« Ta peur est naturelle : l'instinct de conservation fait partie de la volonté du cosmos, alors écoute-la. »", pourquoi: "Piège : les stoïciens disent bien qu'il est naturel d'aimer la vie, mais ils ajoutent qu'il ne faut PAS craindre la mort, qui fait aussi partie de la volonté du cosmos." },
+      { texte: "« La mort n'est pas à craindre, puisque tu ne seras plus là pour la ressentir quand elle arrivera. »", pourquoi: "Même conclusion, mais c'est l'argument d'Épicure (basé sur la sensation). Les stoïciens parlent de destin et de contrôle." },
+      { texte: "« Personne ne peut savoir si la mort est un bien ou un mal : suspends ton jugement et reste tranquille. »", pourquoi: "C'est la position sceptique (Pyrrhon). Les stoïciens, eux, affirment que la mort est voulue par le cosmos et donc indifférente." }
     ],
     dissert: "Pour les stoïciens, la mort fait partie de la volonté du cosmos, au même titre que la vie. Comme elle est hors de notre contrôle, il est inutile de s'en inquiéter. Ce qui trouble Maxime, ce n'est donc pas la mort elle-même, mais l'opinion qu'il en a. Comme le dit Épictète, « ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont »."
   },
@@ -453,10 +453,10 @@ const situations = [
     contexte: "Camille vient de s'acheter le dernier téléphone. Une semaine plus tard, elle veut déjà la montre qui va avec, puis les écouteurs, puis un nouvel étui. Elle se sent toujours un peu insatisfaite.",
     question: "Comment Épicure analyserait-il les désirs de Camille ?",
     choix: [
-      { texte: "Ce sont des désirs vains : infinis et en mouvement. Ils créent toujours d'autres désirs, donc plus d'insatisfaction que de plaisir.", bon: true, pourquoi: "Parfait. Ces désirs ne sont ni naturels ni nécessaires. Ils viennent d'idées fausses (la publicité, ce que les autres ont) et ne peuvent jamais être comblés." },
-      { texte: "Ce sont des désirs naturels et nécessaires, parce qu'aujourd'hui on a besoin d'un téléphone.", pourquoi: "Un téléphone peut être utile, mais vouloir sans cesse le dernier modèle et tous les accessoires, ça ne vient pas de la nature. C'est un désir qui ne s'arrête jamais." },
-      { texte: "C'est bien, car le plaisir est le bien suprême : plus elle achète, plus elle est heureuse.", pourquoi: "C'est le piège ! Épicure est hédoniste, mais modéré : certains plaisirs amènent plus de souffrance (ici, l'insatisfaction constante)." },
-      { texte: "Elle devrait accepter ses désirs, car ils font partie de son destin.", pourquoi: "C'est une idée stoïcienne déformée. Et les stoïciens diraient plutôt de désirer ce qui est présent." }
+      { texte: "Ce sont des désirs vains : ils ne viennent pas de la nature, en appellent toujours d'autres et ne peuvent jamais être comblés.", bon: true, pourquoi: "Oui. Ils sont infinis et « en mouvement » : chaque désir comblé en crée un nouveau, donc plus d'insatisfaction que de plaisir." },
+      { texte: "Ce sont des désirs pour le confort : aujourd'hui, la technologie fait partie de ce dont on a besoin pour bien vivre.", pourquoi: "Piège : les désirs « pour le confort » existent chez Épicure, mais ils sont limités et disparaissent une fois comblés. Ceux de Camille ne s'arrêtent jamais." },
+      { texte: "Ce sont des plaisirs, donc des biens : le seul problème, c'est qu'elle n'a pas assez d'argent pour tout s'offrir.", pourquoi: "C'est vrai que tout plaisir est bon pour Épicure, mais tous ne doivent pas être poursuivis : certains amènent plus de souffrance que de plaisir." },
+      { texte: "Ce sont des désirs naturels qu'elle comble trop vite : elle devrait attendre un peu avant chaque achat.", pourquoi: "Le problème n'est pas la vitesse, mais la nature du désir : il ne vient pas de la nature, mais d'idées fausses (publicité, comparaison)." }
     ],
     dissert: "Épicure distingue les désirs naturels et nécessaires, qui sont limités et faciles à combler, des désirs vains, qui sont infinis. Par exemple, une personne qui veut toujours le dernier téléphone, puis la montre assortie, puis de nouveaux écouteurs, n'arrivera jamais à l'ataraxie, puisque chaque désir comblé en crée un nouveau. Ainsi, le plaisir épicurien n'est pas d'accumuler, mais de limiter ses désirs."
   },
@@ -464,10 +464,10 @@ const situations = [
     contexte: "Thomas a publié une vidéo sur les réseaux sociaux. Quelqu'un a écrit un commentaire méchant. Thomas est enragé, il veut répondre tout de suite et il y pense toute la soirée.",
     question: "Quel conseil lui donnerait Épictète ?",
     choix: [
-      { texte: "« Ce n'est pas cette personne qui t'irrite, c'est ton opinion sur ce qu'elle a dit. Prends du temps avant de réagir. »", bon: true, pourquoi: "C'est presque mot pour mot Épictète : « ce n'est ni celui qui te dit des injures [...] qui t'outrage ; mais c'est l'opinion que tu as d'eux ». Et « si tu gagnes du temps, tu seras plus facilement maître de toi-même »." },
-      { texte: "« Réponds-lui pour te défendre, ta réputation est importante. »", pourquoi: "Pour les stoïciens, la réputation est un bien extérieur : elle ne dépend pas de nous, donc elle est indifférente." },
-      { texte: "« Supprime ton compte, les réseaux sociaux sont une convention artificielle. »", pourquoi: "Ça ressemble plus aux cyniques (critique des conventions de la société)." },
-      { texte: "« Pense aux plaisirs que tes autres vidéos t'ont apportés pour compenser. »", pourquoi: "Compenser par le souvenir des plaisirs, c'est une stratégie d'Épicure pour supporter la douleur." }
+      { texte: "« Ce n'est pas le commentaire qui te blesse, mais l'opinion que tu t'en fais. Laisse passer du temps avant de réagir. »", bon: true, pourquoi: "C'est presque mot pour mot Épictète : « c'est l'opinion que tu as d'eux » qui t'outrage, et « si tu gagnes du temps, tu seras plus facilement maître de toi-même »." },
+      { texte: "« Ta colère est légitime, mais cache-la : un sage ne montre jamais ses émotions devant les autres. »", pourquoi: "Piège : c'est le sens courant de « stoïque » (rester impassible). Épictète ne dit pas de cacher sa colère, mais de corriger le jugement qui la cause." },
+      { texte: "« Cette personne a été injuste avec toi : c'est à elle de changer d'attitude, pas à toi. »", pourquoi: "Pour Épictète, c'est l'attitude de l'ignorant : il attend son bien ou son mal des autres. Le sage n'attend que de lui-même." },
+      { texte: "« Pense aux vidéos qui t'ont rendu fier : ce souvenir va compenser la peine causée par l'insulte. »", pourquoi: "Compenser une douleur par le souvenir des plaisirs passés, c'est la stratégie d'Épicure (4e remède)." }
     ],
     dissert: "Pour Épictète, la seule chose que nous contrôlons vraiment, c'est le jugement que nous portons sur les événements. Par exemple, quand quelqu'un reçoit un commentaire méchant en ligne, ce n'est pas le commentaire qui le blesse, mais l'opinion qu'il s'en fait. C'est pourquoi le sage stoïcien prend le temps de réfléchir avant de réagir : il reste ainsi maître de lui-même."
   },
@@ -475,10 +475,10 @@ const situations = [
     contexte: "Sarah a appris qu'elle n'a pas été acceptée dans le programme universitaire qu'elle voulait. Elle pleure et répète : « C'est injuste, ça n'aurait jamais dû arriver. »",
     question: "Que lui répondrait un stoïcien ?",
     choix: [
-      { texte: "« Le résultat ne dépend plus de toi. Ce qui dépend de toi, c'est comment tu vas réagir et jouer le rôle que le destin te donne. »", bon: true, pourquoi: "Oui. C'est l'image de l'acteur d'Épictète : on ne choisit pas son rôle, mais on peut bien le jouer. Et « veuille que ce qui arrive arrive comme il arrive »." },
-      { texte: "« Tu as raison, c'est injuste. Bats-toi pour changer le système d'admission. »", pourquoi: "Ça ressemble à la critique d'Angela Davis contre les stoïciens. Un stoïcien dirait plutôt d'accepter ce qu'on ne contrôle pas." },
-      { texte: "« Ce n'est qu'une douleur passagère : plus elle est intense, plus elle sera courte. »", pourquoi: "C'est l'argument d'Épicure sur la gestion des souffrances inévitables (4e remède)." },
-      { texte: "« Les universités sont des institutions artificielles, tu n'en as pas besoin. »", pourquoi: "C'est le genre de provocation qu'un cynique comme Diogène ferait." }
+      { texte: "« Ce refus ne dépend plus de toi. Ce qui dépend de toi, c'est la façon dont tu vas jouer le rôle qui t'est donné. »", bon: true, pourquoi: "Oui, c'est l'image de l'acteur d'Épictète : on ne choisit pas son rôle, mais on peut bien le jouer." },
+      { texte: "« C'est injuste, mais tu es libre de choisir d'être heureuse : ta vie n'est pas décidée d'avance. »", pourquoi: "Piège : « notre vie n'est pas décidée d'avance », c'est la réponse d'Épicure à Hégésias. Les stoïciens sont déterministes : tout ce qui arrive est voulu par le cosmos." },
+      { texte: "« Une peine aussi intense ne dure jamais longtemps : dans quelques jours, tu iras déjà mieux. »", pourquoi: "C'est Épicure : plus une douleur est intense, plus elle est courte." },
+      { texte: "« Ne renonce jamais : le sage stoïcien se bat contre l'adversité jusqu'à ce qu'il obtienne ce qu'il veut. »", pourquoi: "Le résultat de l'admission n'est pas sous son contrôle. Vouloir forcer ce qu'on ne contrôle pas, c'est justement ce qui rend malheureux selon les stoïciens." }
     ],
     dissert: "Selon les stoïciens, le cosmos est rationnel et tout ce qui arrive a une raison. Il est donc inutile de lutter contre un événement qui est déjà arrivé. Par exemple, une étudiante refusée dans le programme de son choix ne peut pas changer cette décision. Par contre, elle peut choisir son attitude. Comme l'écrit Sénèque, « le destin guide celui qui l'accepte, il traîne celui qui lui résiste »."
   },
@@ -486,10 +486,10 @@ const situations = [
     contexte: "Jules a mal au dos tous les jours depuis un accident. Les médecins disent que la douleur ne partira peut-être jamais complètement.",
     question: "Comment Épicure aiderait-il Jules à vivre avec sa douleur ?",
     choix: [
-      { texte: "Une douleur qui dure longtemps est moins intense. Et Jules peut la compenser par le souvenir de plaisirs passés et l'anticipation de plaisirs futurs.", bon: true, pourquoi: "Exact, c'est le 4e remède : « il est facile de supporter la souffrance ». Épicure lui-même l'a fait sur son lit de mort (Lettre à Idoménée)." },
-      { texte: "La douleur n'est ni bonne ni mauvaise, elle est indifférente car elle ne dépend pas de lui.", pourquoi: "C'est la position stoïcienne. Pour Épicure, la douleur est un vrai mal (tout bien et tout mal résident dans la sensation)." },
-      { texte: "Il devrait s'entraîner à endurer encore plus de douleur pour s'endurcir.", pourquoi: "C'est la méthode des cyniques (Diogène qui se roule dans le sable brûlant). Épicure, lui, cherche à éviter les souffrances inutiles." },
-      { texte: "Le bonheur est impossible quand le corps souffre autant.", pourquoi: "Ça, c'est Hégésias, l'hédoniste pessimiste. Épicure pense justement le contraire : le bonheur est possible et même facile." }
+      { texte: "Une douleur qui dure longtemps est moins forte, et il peut la compenser par le souvenir des plaisirs passés et ceux à venir.", bon: true, pourquoi: "Exact, c'est le 4e remède : « il est facile de supporter la souffrance ». Épicure l'a fait lui-même sur son lit de mort (Lettre à Idoménée)." },
+      { texte: "Sa douleur n'est pas vraiment un mal : c'est seulement son jugement sur la douleur qui le fait souffrir.", pourquoi: "Piège : c'est la position stoïcienne. Pour Épicure, la douleur est un vrai mal (tout mal réside dans la sensation), mais on peut la supporter." },
+      { texte: "Il devrait rechercher les plaisirs les plus intenses possibles pour faire oublier sa douleur.", pourquoi: "C'est plutôt Aristippe. Épicure se méfie des plaisirs intenses qui amènent plus de souffrance." },
+      { texte: "Une douleur aussi longue empêche le bonheur : il doit d'abord guérir avant de pouvoir être heureux.", pourquoi: "Ça ressemble à Hégésias (le bonheur est impossible quand le corps souffre). Épicure pense que le bonheur reste possible et même facile." }
     ],
     dissert: "Épicure reconnaît que certaines souffrances sont inévitables, mais il affirme qu'elles sont faciles à supporter. En effet, plus une douleur dure longtemps, moins elle est intense. De plus, on peut la compenser par le souvenir des plaisirs passés. Épicure en donne lui-même l'exemple dans sa Lettre à Idoménée : malgré une souffrance « inexprimable » le jour de sa mort, il trouve de la joie dans le souvenir de ses discours."
   },
@@ -497,10 +497,10 @@ const situations = [
     contexte: "Ton amie te dit : « Moi, je suis épicurienne ! Je sors tous les soirs, je mange au resto, je bois, je profite de la vie au max ! »",
     question: "Qu'est-ce qui cloche dans ce que dit ton amie ?",
     choix: [
-      { texte: "Elle confond le sens courant et le sens philosophique. Épicure prône un plaisir modéré, l'absence de trouble, et il dit que certains plaisirs amènent plus de souffrances.", bon: true, pourquoi: "Exactement. Son mode de vie ressemble plutôt à Aristippe (profiter du moment présent). Épicure dirait : attention au lendemain de veille !" },
-      { texte: "Rien, Épicure dit que le plaisir est le but de la vie, donc elle a raison.", pourquoi: "C'est vrai qu'Épicure dit ça, mais il ne pense pas que tous les plaisirs sont bons à prendre. C'est un hédonisme modéré." },
-      { texte: "Elle devrait plutôt dire qu'elle est stoïcienne.", pourquoi: "Non, les stoïciens ne cherchent pas le plaisir du tout. Pour eux, seule la vertu est bonne." },
-      { texte: "Épicure est contre le plaisir, il veut qu'on vive dans un tonneau.", pourquoi: "Le tonneau, c'est Diogène le cynique ! Et Épicure n'est pas contre le plaisir : il en fait le principe de la vie heureuse." }
+      { texte: "Elle confond les deux sens du mot : Épicure cherche l'absence de trouble, et certains plaisirs causent plus de souffrance qu'ils n'en valent.", bon: true, pourquoi: "Exactement. Son mode de vie ressemble plutôt à celui d'Aristippe." },
+      { texte: "Elle a raison sur le fond, puisque le plaisir est le seul bien, mais le mot juste serait « hédoniste ».", pourquoi: "Piège : Épicure est bien hédoniste, mais son hédonisme est modéré. Sortir tous les soirs amène des souffrances (fatigue, dépenses) qu'il conseillerait d'éviter." },
+      { texte: "Elle a raison, à condition de ne rien regretter le lendemain : seul compte le plaisir du moment présent.", pourquoi: "Profiter du moment présent sans penser au lendemain, c'est Aristippe. Épicure pense justement aux conséquences des plaisirs." },
+      { texte: "Elle se trompe, car pour Épicure le bonheur ne vient pas du plaisir, mais de la vertu.", pourquoi: "C'est la position stoïcienne. Pour Épicure, le plaisir est bien « le principe et la fin de la vie bienheureuse »." }
     ],
     dissert: "Contrairement au sens courant du mot « épicurien », Épicure ne recommande pas de profiter de tous les plaisirs. Selon lui, le plus grand plaisir est l'ataraxie, c'est-à-dire l'absence de trouble. Ainsi, une personne qui fait la fête tous les soirs risque de subir plus de souffrances (fatigue, dépenses, malaises) que de plaisirs, ce qui va à l'encontre du véritable hédonisme épicurien."
   },
@@ -508,10 +508,10 @@ const situations = [
     contexte: "Léo a menti à ses parents. Depuis, il a peur que Dieu le punisse et ça l'empêche d'être tranquille.",
     question: "Que dirait Épicure à Léo ?",
     choix: [
-      { texte: "Les dieux sont parfaitement heureux et rien ne peut les troubler, donc ils ne peuvent pas être en colère contre lui.", bon: true, pourquoi: "C'est le 1er remède : les dieux ne sont pas à craindre. Leur bonheur parfait implique qu'ils ne se laissent pas troubler par nos actions." },
-      { texte: "Les dieux n'existent pas, donc il n'a rien à craindre.", pourquoi: "Attention, piège ! Épicure dit que les dieux existent. Ils ne sont juste pas comme la foule les imagine." },
-      { texte: "Dieu, c'est le cosmos, et le cosmos veut que tout arrive comme ça arrive.", pourquoi: "C'est le panthéisme des stoïciens." },
-      { texte: "Il devrait arrêter de mentir pour être vertueux, car seule la vertu est un bien.", pourquoi: "« Seule la vertu est un bien », c'est la conclusion de l'argument stoïcien." }
+      { texte: "Un dieu parfaitement heureux ne se laisse pas troubler par nos actions : il ne peut donc pas être en colère contre lui.", bon: true, pourquoi: "C'est le 1er remède : les dieux ne sont pas à craindre." },
+      { texte: "Les dieux n'existent pas vraiment : ce sont des inventions de la foule, il n'a donc rien à craindre.", pourquoi: "Piège ! Épicure dit que les dieux existent. Ce qui est faux, ce sont les idées que la foule s'en fait." },
+      { texte: "Ce que le divin veut arrivera de toute façon : sa peur ne changera rien à ce qui lui est destiné.", pourquoi: "Un divin qui a une volonté et un destin, c'est le cosmos des stoïciens. Les dieux d'Épicure ne s'occupent pas de nous." },
+      { texte: "Les dieux jugent nos actes, mais un dieu parfaitement bon finit toujours par pardonner.", pourquoi: "Pour Épicure, les dieux ne jugent rien du tout : ils sont indifférents à ce que font les humains." }
     ],
     dissert: "Pour Épicure, avoir peur des dieux est irrationnel. En effet, les dieux sont des êtres éternels dans un état de bonheur parfait. Or, un être parfaitement heureux ne peut pas se laisser troubler par les actions des humains. Il est donc impossible que les dieux se mettent en colère à cause de nos fautes, et cette peur ne fait que nous priver de l'ataraxie."
   },
@@ -519,10 +519,10 @@ const situations = [
     contexte: "Le chat de Maya, qu'elle avait depuis 12 ans, vient de mourir. Elle est inconsolable.",
     question: "Quel exercice spirituel stoïcien Épictète lui proposerait-il ?",
     choix: [
-      { texte: "Ne pas dire « Je l'ai perdu », mais « Je l'ai rendu ». Tout ce qu'on a nous est prêté par le cosmos.", bon: true, pourquoi: "Oui, c'est l'exercice de méditer sur le changement et la mort. On profite des choses « comme les passants d'une hôtellerie », en sachant qu'elles ne nous appartiennent pas." },
-      { texte: "Se rappeler les bons moments avec son chat pour compenser la douleur.", pourquoi: "Compenser par les souvenirs heureux, c'est Épicure (4e remède)." },
-      { texte: "Adopter tout de suite un autre chat pour combler le vide.", pourquoi: "Ce n'est pas un exercice stoïcien : ça ne change rien à son jugement sur la perte." },
-      { texte: "Se dire qu'on ne peut pas savoir si la mort de son chat est un mal.", pourquoi: "Ça, c'est le scepticisme de Pyrrhon (suspension du jugement)." }
+      { texte: "Se dire « je l'ai rendu » plutôt que « je l'ai perdu » : ce qu'on aime nous est seulement prêté.", bon: true, pourquoi: "Oui, c'est l'exercice de méditer sur le changement et la mort. On profite des choses « comme les passants d'une hôtellerie »." },
+      { texte: "Se rappeler les meilleurs moments passés avec son chat : ces souvenirs vont compenser sa peine.", pourquoi: "Compenser par les souvenirs heureux, c'est Épicure (4e remède)." },
+      { texte: "Se dire que la mort n'est rien pour son chat, puisqu'il ne ressent plus rien maintenant.", pourquoi: "C'est l'argument d'Épicure sur la mort. Et ça ne règle pas la peine de Maya, qui vient de la perte." },
+      { texte: "Ne plus montrer sa tristesse et ne plus en parler, pour prouver qu'elle est forte.", pourquoi: "C'est le sens courant de « stoïque ». Les stoïciens ne demandent pas de cacher ses émotions, mais de changer son jugement." }
     ],
     dissert: "Les stoïciens proposent des exercices spirituels pour se préparer aux pertes. Épictète recommande par exemple de ne jamais dire « je l'ai perdu », mais plutôt « je l'ai rendu ». Ainsi, une personne dont l'animal meurt peut comprendre qu'il ne lui appartenait pas vraiment : il lui avait été prêté par le cosmos. Cette façon de penser lui permet de transformer sa souffrance en acceptation."
   },
@@ -530,10 +530,10 @@ const situations = [
     contexte: "Noah a honte d'aller à l'école avec un vieux manteau usé. Il a l'impression que tout le monde le juge.",
     question: "Qu'est-ce qu'un cynique comme Diogène lui dirait ?",
     choix: [
-      { texte: "Avoir honte de ça, c'est accorder de la valeur à une convention artificielle. Le vrai riche, c'est celui qui se suffit à lui-même.", bon: true, pourquoi: "C'est l'esprit cynique : critiquer les artifices de la société et cultiver l'autarcie. Diogène allait même jusqu'à cultiver volontairement l'humiliation pour s'en libérer." },
-      { texte: "Il devrait économiser pour s'acheter un nouveau manteau.", pourquoi: "Ce serait donner raison à la convention sociale, tout le contraire du cynisme." },
-      { texte: "Il ne peut pas être certain que les autres le jugent, donc il devrait suspendre son jugement.", pourquoi: "C'est une réponse sceptique." },
-      { texte: "Le plaisir d'avoir un beau manteau est un désir naturel et nécessaire.", pourquoi: "Avoir chaud est naturel et nécessaire, mais avoir un beau manteau à la mode, c'est un désir vain (selon Épicure)." }
+      { texte: "Sa honte vient d'une convention de la société ; le vrai riche, c'est celui qui se suffit à lui-même.", bon: true, pourquoi: "C'est l'esprit cynique : critiquer les artifices de la société et cultiver l'autarcie." },
+      { texte: "Ce qui le trouble, ce n'est pas son manteau, mais son opinion sur ce que les autres pensent de lui.", pourquoi: "Très proche, mais c'est la formulation d'Épictète (stoïcien). Le cynique insiste plutôt sur la société et ses conventions artificielles." },
+      { texte: "Avoir chaud est un désir naturel et nécessaire : un manteau simple et usé suffit amplement.", pourquoi: "C'est un raisonnement épicurien (le tri des désirs)." },
+      { texte: "Il ne peut pas être certain que les autres le jugent : il devrait suspendre son jugement.", pourquoi: "C'est une réponse sceptique." }
     ],
     dissert: "Pour les cyniques, nos croyances fausses viennent de la société, qui nous fait valoriser des choses artificielles. Une personne qui a honte de porter des vêtements usés souffre donc à cause d'une convention, et non à cause d'un vrai manque. Diogène affirmait d'ailleurs que le riche est « celui qui se suffit à lui-même »."
   },
@@ -541,10 +541,10 @@ const situations = [
     contexte: "Tu regardes une paille dans un verre d'eau : elle a l'air cassée. Ton ami dit : « Tu vois, nos sens nous mentent ! »",
     question: "Que répondrait Épicure ?",
     choix: [
-      { texte: "Les sens ne mentent jamais. C'est notre jugement sur la sensation qui peut être faux.", bon: true, pourquoi: "C'est la théorie de l'erreur d'Épicure. La vue montre exactement ce qu'elle reçoit. L'erreur, c'est de conclure que la paille est vraiment cassée." },
-      { texte: "Ton ami a raison : la certitude n'est pas accessible aux humains.", pourquoi: "Ça, c'est la position des sceptiques, qui ne font pas confiance aux sens. Épicure est empiriste : il leur fait confiance." },
-      { texte: "La perception est une impression hors de notre contrôle, mais notre assentiment est sous notre contrôle.", pourquoi: "C'est très proche de l'idée, mais c'est le vocabulaire stoïcien (impression, assentiment)." },
-      { texte: "Il faut se fier à la raison plutôt qu'aux sens.", pourquoi: "Ça ressemble plus à Platon. Pour Épicure, on doit raisonner seulement à partir de nos sensations." }
+      { texte: "Sa vue rapporte fidèlement ce qu'elle reçoit ; l'erreur vient du jugement qu'on ajoute à la sensation.", bon: true, pourquoi: "C'est la théorie de l'erreur d'Épicure : la sensation n'est jamais fausse, c'est notre jugement qui l'est." },
+      { texte: "Ses sens se sont trompés cette fois-ci, mais en général on peut leur faire confiance.", pourquoi: "Piège : Épicure dit que les sens ne trompent JAMAIS, pas « presque jamais »." },
+      { texte: "L'impression ne dépend pas de nous, mais on est responsable d'y donner ou non notre assentiment.", pourquoi: "C'est très proche de l'idée, mais c'est le vocabulaire stoïcien (impression, assentiment)." },
+      { texte: "Puisque nos sens peuvent nous tromper, il ne faut jamais leur accorder notre confiance.", pourquoi: "C'est la position sceptique. Épicure est empiriste : il fait confiance aux sens." }
     ],
     dissert: "Épicure adopte une théorie de la connaissance empiriste : toute connaissance part des sensations. Selon lui, les sens ne nous trompent jamais. Par exemple, quand une paille semble cassée dans un verre d'eau, la vue rapporte fidèlement ce qu'elle perçoit. L'erreur vient plutôt du jugement que l'on porte sur cette sensation, lorsqu'on conclut que la paille est réellement brisée."
   },
@@ -552,10 +552,10 @@ const situations = [
     contexte: "Une militante pour le climat lit Marc Aurèle et dit : « Si tout le monde accepte le monde tel qu'il est, rien ne va jamais changer ! »",
     question: "Quelle critique du stoïcisme fait-elle ?",
     choix: [
-      { texte: "La critique du progrès : accepter son destin peut mener à la passivité face aux injustices.", bon: true, pourquoi: "C'est la critique d'Angela Davis : « I am changing the things I cannot accept. » Et de G. B. Shaw : tout progrès dépend de l'homme « déraisonnable »." },
-      { texte: "La critique sur la liberté de choisir ses émotions.", pourquoi: "C'est une autre critique : on ne choisit pas toujours ce qu'on ressent. Ici, elle parle plutôt du changement du monde." },
-      { texte: "La critique de l'hédonisme : tout le monde ne cherche pas le plaisir.", pourquoi: "Ça, c'est une critique d'Épicure, pas des stoïciens." },
-      { texte: "La critique des dieux : ils ne sont pas à craindre.", pourquoi: "Ce n'est pas une critique, c'est un des remèdes d'Épicure." }
+      { texte: "Accepter tout ce qui arrive mène à la passivité : le progrès dépend de ceux qui refusent le monde tel qu'il est.", bon: true, pourquoi: "C'est la critique du progrès (Angela Davis, G. B. Shaw)." },
+      { texte: "Le cosmos stoïcien est censé être bon et juste, ce qui est difficile à croire devant une catastrophe écologique.", pourquoi: "C'est aussi une critique vue en classe, mais la militante ne parle pas de la bonté du cosmos : elle parle de ce qui arrive si tout le monde accepte." },
+      { texte: "On ne choisit pas ses émotions : sa colère face à la crise climatique ne peut pas simplement être « jugée autrement ».", pourquoi: "Autre vraie critique des stoïciens, mais ce n'est pas celle qu'elle fait." },
+      { texte: "Si tout est déterminé, on ne peut juger les gens que sur leurs intentions, ce qui contredit notre idée de la justice.", pourquoi: "Encore une vraie critique, mais elle porte sur la justice, pas sur le changement du monde." }
     ],
     dissert: "On peut toutefois reprocher aux stoïciens d'encourager une certaine passivité. En effet, si chacun accepte le monde tel qu'il est, aucune injustice ne sera jamais corrigée. Par exemple, les mouvements pour le climat ou pour les droits civiques n'auraient jamais existé si leurs militants avaient simplement accepté leur sort. Comme l'affirme Angela Davis, il faut parfois changer les choses qu'on ne peut pas accepter."
   },
@@ -563,10 +563,10 @@ const situations = [
     contexte: "Une nageuse s'entraîne 6 heures par jour depuis 10 ans. Elle a mal partout, elle a sacrifié ses fins de semaine, mais elle dit : « Ça en vaut la peine, je veux aller aux Olympiques. »",
     question: "Quelle critique d'Épicure peut-on faire avec cet exemple ?",
     choix: [
-      { texte: "Certaines vies pleines de souffrance en valent la peine, donc le plaisir n'est peut-être pas le seul bien.", bon: true, pourquoi: "Exact. Cet exemple montre qu'on peut choisir la souffrance pour un but qu'on juge plus important que le plaisir (le dépassement, la réussite, le sens)." },
-      { texte: "Elle a des désirs vains, donc elle donne raison à Épicure.", pourquoi: "C'est une façon de défendre Épicure, mais la question demande une critique." },
-      { texte: "Elle devrait accepter son destin au lieu de vouloir changer les choses.", pourquoi: "C'est une idée stoïcienne, pas une critique d'Épicure." },
-      { texte: "La certitude de gagner n'est pas accessible.", pourquoi: "Ça n'a pas de lien avec la thèse d'Épicure sur le plaisir." }
+      { texte: "Certaines vies pleines de souffrance valent la peine : le plaisir n'est peut-être pas le seul bien qu'on poursuit.", bon: true, pourquoi: "Exact. Elle choisit la souffrance pour un but qu'elle juge plus important que le plaisir." },
+      { texte: "Elle montre que le bonheur est impossible quand le corps souffre autant : Hégésias avait raison contre Épicure.", pourquoi: "Elle ne dit pas qu'elle est malheureuse, au contraire : elle dit que ça en vaut la peine." },
+      { texte: "Une fois ses médailles gagnées, elle risque de tomber dans l'ennui, comme le prédit Schopenhauer.", pourquoi: "C'est une vraie critique de l'hédonisme, mais ce n'est pas ce que l'exemple montre." },
+      { texte: "Elle prouve que les désirs vains rendent malheureux, ce qui confirme la théorie d'Épicure.", pourquoi: "La question demande une critique. Et rien ne montre qu'elle est malheureuse." }
     ],
     dissert: "On peut cependant critiquer l'hédonisme d'Épicure. En effet, certaines vies remplies de souffrance semblent valoir la peine d'être vécues. Par exemple, une athlète olympique accepte des années de douleur et de sacrifices pour atteindre son objectif. Si le plaisir était vraiment le seul bien, un tel choix serait irrationnel. Pourtant, la plupart des gens admirent ce genre de parcours."
   },
@@ -574,10 +574,10 @@ const situations = [
     contexte: "Un homme voulait aider une personne âgée à traverser la rue, mais il l'a fait trébucher et elle s'est cassé la hanche. Un autre homme a voulu voler une personne âgée, mais il a raté son coup et elle n'a rien eu.",
     question: "Pourquoi cet exemple pose-t-il problème aux stoïciens ?",
     choix: [
-      { texte: "Les stoïciens jugent seulement l'intention, pas les conséquences. Ça semble incompatible avec nos idées de justice.", bon: true, pourquoi: "Oui ! C'est la critique « jugements moraux et déterminisme ». Comme les conséquences sont hors de notre contrôle, les stoïciens ne peuvent juger que l'intention. Pourtant, notre système de justice tient compte de ce que les gens ont réellement fait." },
-      { texte: "Parce que les stoïciens pensent que seul le plaisir compte.", pourquoi: "Non, c'est Épicure qui met le plaisir au centre." },
-      { texte: "Parce que les stoïciens ne croient pas au destin.", pourquoi: "C'est le contraire : les stoïciens sont déterministes et fatalistes." },
-      { texte: "Parce que la personne âgée devrait être indifférente à sa douleur.", pourquoi: "C'est vrai pour un stoïcien, mais ce n'est pas le problème que l'exemple soulève." }
+      { texte: "Ils ne peuvent juger que l'intention, puisque les conséquences ne dépendent pas de nous ; ça heurte notre idée de la justice.", bon: true, pourquoi: "Oui, c'est la critique « jugements moraux et déterminisme »." },
+      { texte: "Ils devraient déclarer les deux hommes innocents, puisque tout ce qui arrive est voulu par le cosmos.", pourquoi: "Non : les stoïciens jugent l'intention, donc le voleur a un vice. Le problème est ailleurs : ils ne tiennent pas compte de la blessure réelle." },
+      { texte: "Ils jugeraient plus sévèrement le premier homme, car c'est lui qui a causé une vraie blessure.", pourquoi: "C'est le contraire : pour les stoïciens, seule l'intention compte, et le premier voulait bien faire." },
+      { texte: "Ils ne pourraient pas trancher, car on ne peut jamais connaître avec certitude l'intention de quelqu'un.", pourquoi: "Ce doute sur la certitude ressemble au scepticisme, pas aux stoïciens." }
     ],
     dissert: "Le déterminisme stoïcien pose aussi un problème moral. Puisque les conséquences de nos actes ne dépendent pas de nous, les stoïciens ne peuvent juger que les intentions. Ainsi, celui qui blesse quelqu'un en voulant l'aider serait plus vertueux que celui qui rate un vol. Cette conclusion semble pourtant incompatible avec notre conception de la justice, qui tient compte des gestes réellement posés."
   },
@@ -585,10 +585,10 @@ const situations = [
     contexte: "Émilie dit : « Moi, je ne m'en fais jamais. De toute façon, on ne peut être sûr de rien, alors à quoi bon s'en faire ? »",
     question: "De quelle école Émilie se rapproche-t-elle ?",
     choix: [
-      { texte: "Des sceptiques : la certitude est impossible, donc on suspend son jugement et on devient indifférent.", bon: true, pourquoi: "C'est Pyrrhon : suspension du jugement, puis aphasie, puis ataraxie." },
-      { texte: "Des épicuriens : elle cherche l'absence de trouble.", pourquoi: "Elle cherche bien la tranquillité, mais sa raison (« on ne peut être sûr de rien ») est sceptique. Épicure, lui, fait confiance aux sens." },
-      { texte: "Des stoïciens : elle accepte son destin.", pourquoi: "Elle ne parle pas du destin ou du cosmos, mais de l'impossibilité de savoir." },
-      { texte: "Des cyniques : elle se moque des conventions.", pourquoi: "Rien dans ce qu'elle dit ne critique la société." }
+      { texte: "Des sceptiques : la certitude est inaccessible, donc on suspend son jugement et on devient tranquille.", bon: true, pourquoi: "C'est Pyrrhon : suspension du jugement, puis aphasie, puis ataraxie." },
+      { texte: "Des épicuriens : elle cherche l'ataraxie, c'est-à-dire l'absence de trouble dans l'âme.", pourquoi: "Piège : le but (la tranquillité) ressemble à Épicure, mais sa raison (« on ne peut être sûr de rien ») est sceptique. Épicure fait confiance aux sens." },
+      { texte: "Des stoïciens : elle refuse de se laisser troubler par ce qu'elle ne contrôle pas.", pourquoi: "Elle ne parle pas de contrôle, mais de l'impossibilité de savoir." },
+      { texte: "Des cyniques : elle refuse les inquiétudes artificielles que la société nous impose.", pourquoi: "Elle ne critique pas la société." }
     ],
     dissert: "Pour les sceptiques, comme Pyrrhon, la certitude n'est pas accessible aux humains. Il faut donc suspendre son jugement. Cette attitude mène d'abord à l'aphasie, puis à l'ataraxie, c'est-à-dire à la tranquillité de l'âme."
   },
@@ -596,10 +596,10 @@ const situations = [
     contexte: "Félix est convaincu qu'il doit être le meilleur de sa classe pour être heureux. Chaque fois qu'il a moins de 90 %, il est découragé pendant des jours.",
     question: "Qu'est-ce qu'Épicure ET les stoïciens auraient en commun pour l'aider ?",
     choix: [
-      { texte: "Ils diraient tous les deux que sa souffrance vient d'une croyance fausse, et que la philosophie peut l'en libérer.", bon: true, pourquoi: "Bien vu ! C'est un point commun important pour une dissertation : pour les deux écoles, la philosophie est une médecine de l'âme qui élimine les fausses croyances. Mais Épicure parlerait de désir vain, et les stoïciens de jugement sur ce qu'il ne contrôle pas." },
-      { texte: "Ils diraient tous les deux que le plaisir de la réussite est le bien suprême.", pourquoi: "Non, les stoïciens ne font pas du plaisir un bien. Et pour Épicure, ce désir de réussite est plutôt un désir vain." },
-      { texte: "Ils diraient tous les deux que c'est la volonté du cosmos.", pourquoi: "Seuls les stoïciens parlent de la volonté du cosmos." },
-      { texte: "Ils lui diraient d'abandonner l'école.", pourquoi: "Ni l'un ni l'autre ne dit ça !" }
+      { texte: "Les deux verraient dans sa souffrance le fruit d'une croyance fausse, dont la philosophie peut le libérer.", bon: true, pourquoi: "Bien vu ! C'est un point commun important : pour les deux écoles, la philosophie soigne l'âme en éliminant les fausses croyances." },
+      { texte: "Les deux lui diraient que ses notes ne dépendent pas de lui et qu'il doit donc accepter ses résultats.", pourquoi: "Ça, c'est seulement stoïcien. Épicure ne parle pas de ce qui dépend de nous ou non." },
+      { texte: "Les deux lui diraient que sa déception est une douleur courte, compensée par ses réussites passées.", pourquoi: "Ça, c'est seulement Épicure (4e remède)." },
+      { texte: "Les deux lui diraient que la réussite est un bien, mais qu'il faut la rechercher avec modération.", pourquoi: "Pour les stoïciens, seule la vertu est un bien : la réussite est indifférente." }
     ],
     dissert: "Bien qu'ils s'opposent sur plusieurs points, Épicure et les stoïciens s'entendent sur une idée : nos souffrances viennent souvent de nos croyances fausses. Par exemple, un élève convaincu qu'il doit être le meilleur pour être heureux souffre à cause de cette idée. Pour Épicure, il s'agit d'un désir vain ; pour les stoïciens, d'un jugement sur une chose qui ne dépend pas entièrement de lui."
   }
@@ -623,7 +623,13 @@ const quiDit = [
   { phrase: "Nos sens ne nous trompent jamais, c'est notre jugement qui se trompe.", reponse: "Épicure", pourquoi: "C'est la théorie de l'erreur d'Épicure. Les stoïciens disent quelque chose de proche, mais avec le vocabulaire de l'assentiment." },
   { phrase: "L'erreur vient de l'assentiment qu'on donne à une représentation fausse.", reponse: "Stoïciens", pourquoi: "Impression (hors contrôle) + assentiment (sous contrôle) : c'est la théorie stoïcienne de la connaissance." },
   { phrase: "Il faut désirer ce qui est présent.", reponse: "Stoïciens", pourquoi: "Marc Aurèle : agir comme si chaque action était la dernière, car on ne contrôle pas demain." },
-  { phrase: "Il faut limiter ses désirs pour être heureux.", reponse: "Les deux", pourquoi: "Épicure : éviter les désirs vains. Stoïciens : choisir ses désirs, désirer ce que la nature veut." }
+  { phrase: "Il faut limiter ses désirs pour être heureux.", reponse: "Les deux", pourquoi: "Épicure : éviter les désirs vains. Stoïciens : choisir ses désirs, désirer ce que la nature veut." },
+  { phrase: "L'âme survit à la mort du corps.", reponse: "Aucun des deux", pourquoi: "Piège ! Pour Épicure, l'âme est faite d'atomes qui se dispersent. Pour les stoïciens, la mort est un retour à l'unité du cosmos, pas une survie personnelle." },
+  { phrase: "Il faut profiter de tous les plaisirs du moment présent.", reponse: "Aucun des deux", pourquoi: "C'est Aristippe de Cyrène. Épicure est un hédoniste modéré, et les stoïciens ne cherchent pas le plaisir." },
+  { phrase: "Le bonheur est impossible, car le corps souffre trop et la Fortune empêche nos espoirs.", reponse: "Aucun des deux", pourquoi: "C'est Hégésias, l'hédoniste pessimiste. Épicure et les stoïciens pensent tous les deux que le bonheur est possible." },
+  { phrase: "La douleur physique n'est pas un mal.", reponse: "Stoïciens", pourquoi: "Pour les stoïciens, elle est indifférente : seul le vice est un mal. Pour Épicure, elle est un vrai mal, même si on peut la supporter." },
+  { phrase: "On ne peut jamais être certain de rien, il faut suspendre son jugement.", reponse: "Aucun des deux", pourquoi: "C'est le scepticisme de Pyrrhon. Épicure fait confiance aux sens, et les stoïciens pensent qu'on peut connaître par l'assentiment donné aux bonnes représentations." },
+  { phrase: "Notre malheur vient de croire qu'on contrôle ce qu'on ne contrôle pas.", reponse: "Stoïciens", pourquoi: "C'est la réponse stoïcienne à « comment nos croyances fausses nous rendent malheureux ». Épicure parle plutôt de croyances qui font paraître le bonheur difficile." }
 ];
 
 const idees = [
@@ -819,54 +825,54 @@ const sujets = [
         partie: "Paragraphe 1 : Épicure",
         question: "Quelle est la meilleure façon d'énoncer la réponse d'Épicure ?",
         choix: [
-          { texte: "Selon Épicure, il ne faut pas craindre la mort, car elle n'est rien pour nous : tant que nous vivons, elle n'est pas là, et quand elle arrive, nous ne sommes plus là pour la ressentir.", bon: true, pourquoi: "C'est une réponse précise : elle dit non ET elle dit pourquoi." },
-          { texte: "Non, pour Épicure il ne faut pas craindre la mort.", pourquoi: "Trop vague ! Le prof demande une réponse précise, pas juste un oui ou un non." },
-          { texte: "Épicure est un philosophe grec qui a beaucoup parlé de la mort.", pourquoi: "Ce n'est pas une réponse à la question." }
+          { texte: "Selon Épicure, il ne faut pas craindre la mort, car elle n'est rien pour nous : tant que nous vivons, elle n'est pas là, et quand elle arrive, nous ne sommes plus là pour la ressentir.", bon: true, pourquoi: "Réponse précise : elle dit non ET pourquoi, avec la bonne raison." },
+          { texte: "Selon Épicure, il ne faut pas craindre la mort, car l'âme est immortelle et ne souffre donc pas de la mort du corps.", pourquoi: "La conclusion est bonne, mais la raison est fausse : pour Épicure, l'âme est faite d'atomes et meurt avec le corps." },
+          { texte: "Selon Épicure, il ne faut pas craindre la mort, car elle fait partie de l'ordre naturel et ne dépend pas de nous.", pourquoi: "C'est la raison des stoïciens (le contrôle, l'ordre du cosmos), pas celle d'Épicure." }
         ]
       },
       {
         partie: "Paragraphe 1 : Épicure",
         question: "Quel lien avec sa théorie permet le mieux d'expliquer cette réponse ?",
         choix: [
-          { texte: "Sa physique matérialiste : l'âme est faite d'atomes qui se dispersent à la mort, donc il ne reste plus rien pour ressentir.", bon: true, pourquoi: "Excellent : tu montres que l'éthique d'Épicure découle de sa physique. C'est ce genre de lien qui donne des points en « précision »." },
-          { texte: "Son hédonisme : il faut profiter de la vie avant de mourir.", pourquoi: "C'est vague, et ça ressemble plus à Aristippe qu'à Épicure." },
-          { texte: "Sa théorie des désirs : vouloir vivre éternellement est un désir vain.", pourquoi: "Ce n'est pas faux, mais ça n'explique pas pourquoi la mort n'est rien pour nous. Le lien avec les atomes de l'âme est beaucoup plus direct." }
+          { texte: "Sa physique matérialiste : l'âme est faite d'atomes qui se dispersent à la mort, donc il ne reste plus rien pour ressentir.", bon: true, pourquoi: "Excellent : tu montres que l'éthique d'Épicure découle de sa physique." },
+          { texte: "Sa théorie des désirs : vouloir vivre éternellement est un désir vain, qui ne peut jamais être comblé.", pourquoi: "Ce n'est pas faux, mais ça n'explique pas POURQUOI la mort n'est rien pour nous. Le lien avec les atomes de l'âme est beaucoup plus direct." },
+          { texte: "Sa théorie de la connaissance : nos sens ne nous montrent rien de ce qui vient après la mort, donc on ne peut rien en savoir.", pourquoi: "Ça ressemble au scepticisme. Épicure ne dit pas qu'on ne peut rien savoir : il affirme que la mort n'est rien." }
         ]
       },
       {
         partie: "Paragraphe 1 : Épicure",
         question: "Quel argument d'Épicure est bien formulé ?",
         choix: [
-          { texte: "1. Si la mort nous affecte, c'est de notre vivant ou quand on est mort. 2. De notre vivant, elle n'est pas là. 3. Quand on est mort, on n'existe plus. C. La mort ne nous affecte jamais, elle n'est rien pour nous.", bon: true, pourquoi: "Bien structuré : les prémisses mènent logiquement à la conclusion." },
-          { texte: "1. La mort fait partie de la volonté du cosmos. 2. On ne peut pas contrôler le cosmos. C. Il ne faut pas craindre la mort.", pourquoi: "C'est un argument stoïcien ! Garde-le pour ton 2e paragraphe." },
-          { texte: "1. Tout le monde meurt. C. Donc il ne faut pas avoir peur.", pourquoi: "Ce n'est pas l'argument d'Épicure, et la conclusion ne découle pas vraiment de la prémisse." }
+          { texte: "1. Si la mort nous affecte, c'est de notre vivant ou quand on est mort. 2. De notre vivant, elle n'est pas là. 3. Quand on est mort, on n'existe plus. C. La mort ne nous affecte jamais.", bon: true, pourquoi: "Bien structuré : les prémisses mènent logiquement à la conclusion." },
+          { texte: "1. La mort fait partie de l'ordre du cosmos. 2. On ne peut pas changer l'ordre du cosmos. C. Il est inutile de craindre la mort.", pourquoi: "Argument valide, mais stoïcien ! Garde-le pour ton 2e paragraphe." },
+          { texte: "1. Tout le monde finit par mourir. 2. Ce qui est naturel ne peut pas être mauvais. C. La mort n'est pas à craindre.", pourquoi: "« La mort est naturelle », c'est la position des cyniques. Épicure, lui, raisonne à partir de la sensation." }
         ]
       },
       {
         partie: "Paragraphe 2 : les stoïciens",
         question: "Quelle est la meilleure façon d'énoncer la réponse des stoïciens ?",
         choix: [
-          { texte: "Pour les stoïciens, il ne faut pas craindre la mort parce qu'elle fait partie de la volonté du cosmos et qu'elle ne dépend pas de nous : seule notre opinion sur la mort peut nous troubler.", bon: true, pourquoi: "Précis, et ça montre bien la différence avec Épicure : même conclusion, mais pour d'autres raisons." },
-          { texte: "Les stoïciens sont d'accord avec Épicure.", pourquoi: "Ils arrivent à la même conclusion, mais pour des raisons très différentes. Il faut le montrer !" },
-          { texte: "Les stoïciens pensent qu'il faut rester stoïque face à la mort.", pourquoi: "Ça utilise le sens courant du mot « stoïque » et ça n'explique rien." }
+          { texte: "Pour les stoïciens, il ne faut pas craindre la mort parce qu'elle est voulue par le cosmos et ne dépend pas de nous : seule notre opinion sur elle peut nous troubler.", bon: true, pourquoi: "Précis, et ça montre la différence avec Épicure : même conclusion, autres raisons." },
+          { texte: "Pour les stoïciens, il ne faut pas craindre la mort, car une fois morts, nous ne ressentons plus aucune souffrance.", pourquoi: "C'est la raison d'Épicure (la sensation), pas celle des stoïciens." },
+          { texte: "Pour les stoïciens, il faut rester impassible devant la mort et ne jamais montrer sa peur aux autres.", pourquoi: "C'est le sens courant de « stoïque ». Il ne s'agit pas de cacher sa peur, mais de ne plus l'avoir en changeant son jugement." }
         ]
       },
       {
         partie: "Paragraphe 2 : les stoïciens",
         question: "Quel exemple illustre le mieux la position stoïcienne ?",
         choix: [
-          { texte: "Une personne qui apprend qu'elle a une maladie incurable ne peut pas changer ce diagnostic. Par contre, elle peut choisir comment vivre le temps qu'il lui reste et voir sa mort comme un retour au cosmos.", bon: true, pourquoi: "Exemple original et bien relié à la théorie (ce qui dépend de nous / ce qui n'en dépend pas)." },
-          { texte: "Socrate n'avait pas peur de la mort.", pourquoi: "C'est un exemple qu'Épictète utilise, mais il est trop court et ne s'éloigne pas des notes. Le critère d'« appropriation » demande tes propres exemples." },
-          { texte: "Une personne qui fait la fête parce qu'elle va mourir un jour.", pourquoi: "Ça n'a rien de stoïcien." }
+          { texte: "Une personne qui apprend qu'elle a une maladie incurable ne peut pas changer ce diagnostic, mais elle peut choisir comment vivre le temps qu'il lui reste.", bon: true, pourquoi: "Exemple original et bien relié à la théorie (ce qui dépend de nous et ce qui n'en dépend pas)." },
+          { texte: "Une personne malade qui se rappelle ses plus beaux souvenirs pour oublier sa peur de mourir.", pourquoi: "Compenser par les souvenirs, c'est Épicure." },
+          { texte: "Une personne malade qui refuse de penser à sa mort et continue sa vie comme si de rien n'était.", pourquoi: "Au contraire, les stoïciens méditent sur la mort pour s'y préparer (exercice spirituel III)." }
         ]
       },
       {
         partie: "Paragraphe 3 : ta position",
         question: "Quel argument critique est le plus pertinent pour ce sujet ?",
         choix: [
-          { texte: "Même si on ne ressent pas la mort, elle nous prive de tout ce qu'on aurait pu vivre : nos projets, nos proches, nos expériences. Il est donc légitime de craindre cette perte.", bon: true, pourquoi: "Très bon ! Cet argument attaque directement la prémisse d'Épicure (« ce qui ne nous affecte pas n'est rien pour nous ») et s'applique aussi aux stoïciens." },
-          { texte: "Épicure et les stoïciens ont tort parce que tout le monde a peur de la mort.", pourquoi: "Ce n'est pas un argument : que tout le monde ait peur ne prouve pas qu'il soit raisonnable d'avoir peur." },
-          { texte: "Les stoïciens ont tort, car le plaisir est le seul bien.", pourquoi: "C'est hors sujet : la question porte sur la mort." }
+          { texte: "Même si on ne ressent pas la mort, elle nous prive de tout ce qu'on aurait pu vivre : il est donc légitime de craindre cette perte.", bon: true, pourquoi: "Très bon : ça attaque directement la prémisse d'Épicure (« ce qui ne nous affecte pas n'est rien pour nous »)." },
+          { texte: "Épicure a tort, car la mort fait souffrir : beaucoup de gens meurent dans de grandes douleurs.", pourquoi: "Ça confond mourir et être mort. La douleur avant la mort arrive de notre vivant, et Épicure y répond avec le 4e remède." },
+          { texte: "Les stoïciens ont tort, car la mort n'est pas voulue par un cosmos : c'est seulement des atomes qui se dispersent.", pourquoi: "Ce n'est pas TON argument, c'est la physique d'Épicure. Le paragraphe 3 demande une réflexion critique personnelle." }
         ]
       }
     ],
@@ -888,45 +894,45 @@ const sujets = [
         partie: "Paragraphe 1 : Épicure",
         question: "Quelle est la réponse précise d'Épicure ?",
         choix: [
-          { texte: "Pour Épicure, la souffrance est un vrai mal, mais on peut quand même être heureux, car la plupart des souffrances sont inutiles et les souffrances inévitables sont faciles à supporter.", bon: true, pourquoi: "C'est nuancé : tu montres qu'Épicure considère la douleur comme un mal (il est hédoniste) ET qu'il croit le bonheur possible." },
-          { texte: "Pour Épicure, la souffrance n'est pas un mal, elle est indifférente.", pourquoi: "Non ! Ça, c'est stoïcien. Pour Épicure, tout mal réside dans la sensation, donc la douleur est un vrai mal." },
-          { texte: "Pour Épicure, on ne peut pas être heureux si on souffre.", pourquoi: "C'est plutôt Hégésias, l'hédoniste pessimiste. Épicure lui répond justement que le bonheur est possible et facile." }
+          { texte: "Pour Épicure, la souffrance est un vrai mal, mais on peut quand même être heureux, car la plupart des souffrances sont inutiles et les autres sont faciles à supporter.", bon: true, pourquoi: "Nuancé : la douleur est un mal (il est hédoniste) ET le bonheur reste possible." },
+          { texte: "Pour Épicure, la souffrance n'empêche pas le bonheur, car c'est seulement notre opinion sur la douleur qui nous fait souffrir.", pourquoi: "C'est l'idée d'Épictète. Pour Épicure, la douleur est un vrai mal, pas seulement une opinion." },
+          { texte: "Pour Épicure, on n'est heureux que si l'on évite toute souffrance, ce qui est rarement possible dans une vie.", pourquoi: "Ça se rapproche d'Hégésias. Épicure pense au contraire que le bonheur est facile." }
         ]
       },
       {
         partie: "Paragraphe 1 : Épicure",
         question: "Quelle explication est la plus complète ?",
         choix: [
-          { texte: "Plus une douleur est intense, plus elle est courte ; plus elle est longue, moins elle est intense. On peut aussi la compenser par le souvenir des plaisirs passés et l'anticipation des plaisirs futurs.", bon: true, pourquoi: "C'est le 4e remède au complet." },
-          { texte: "Il faut s'entraîner à souffrir pour devenir plus fort.", pourquoi: "C'est la méthode des cyniques (Diogène)." },
-          { texte: "Il suffit de ne pas penser à sa douleur.", pourquoi: "Trop vague, et ce n'est pas ce qu'Épicure dit." }
+          { texte: "Plus une douleur est intense, plus elle est courte ; plus elle est longue, moins elle est intense. On peut aussi la compenser par des souvenirs heureux.", bon: true, pourquoi: "C'est le 4e remède au complet." },
+          { texte: "Il faut accepter la souffrance qu'on ne contrôle pas et se libérer de celle qui vient de nos opinions.", pourquoi: "C'est la position stoïcienne sur la souffrance." },
+          { texte: "Il faut s'entraîner à endurer la souffrance pour qu'elle nous touche de moins en moins.", pourquoi: "C'est la méthode des cyniques (Diogène dans le sable brûlant)." }
         ]
       },
       {
         partie: "Paragraphe 2 : les stoïciens",
         question: "Quel est le meilleur argument stoïcien pour ce sujet ?",
         choix: [
-          { texte: "1. Le bien, c'est ce qu'on a le devoir de faire. 2. On a seulement le devoir de faire ce qu'on peut choisir. 3. On peut seulement choisir nos attitudes. C. Seule la vertu est un bien, donc la douleur physique n'est pas un mal.", bon: true, pourquoi: "C'est l'argument central des stoïciens, et il répond directement au sujet : si la douleur n'est pas un mal, elle ne peut pas empêcher le bonheur." },
-          { texte: "1. Tout le monde cherche le plaisir. C. La souffrance est un mal.", pourquoi: "C'est l'hédonisme d'Épicure." },
-          { texte: "1. On ne peut rien savoir. C. On ne sait pas si souffrir est un mal.", pourquoi: "C'est la position sceptique." }
+          { texte: "1. Le bien, c'est ce qu'on a le devoir de faire. 2. On n'a le devoir que de ce qu'on peut choisir. 3. On ne peut choisir que nos attitudes. C. Seule la vertu est un bien, donc la douleur n'est pas un mal.", bon: true, pourquoi: "C'est l'argument central des stoïciens, et il répond au sujet : si la douleur n'est pas un mal, elle n'empêche pas le bonheur." },
+          { texte: "1. Le cosmos est rationnel et bon. 2. Tout ce qui arrive est voulu par le cosmos. C. La douleur est un bien.", pourquoi: "Piège : pour les stoïciens, la douleur n'est pas un bien, elle est INDIFFÉRENTE. Seule la vertu est un bien." },
+          { texte: "1. Tout bien et tout mal résident dans la sensation. 2. La douleur est une sensation désagréable. C. La douleur est un mal.", pourquoi: "C'est un raisonnement épicurien." }
         ]
       },
       {
         partie: "Paragraphe 2 : les stoïciens",
         question: "Quelle phrase fait le meilleur lien entre les deux philosophes ?",
         choix: [
-          { texte: "Contrairement à Épicure, qui voit la douleur comme un mal à gérer, les stoïciens considèrent qu'elle n'est pas un mal du tout, puisqu'elle ne dépend pas de nous.", bon: true, pourquoi: "Parfait : « contrairement à » montre la différence et « puisque » donne la raison. C'est exactement ce que le prof appelle la « qualité des liens »." },
-          { texte: "Deuxièmement, les stoïciens.", pourquoi: "C'est l'exemple de mauvais lien que donne ton prof : une énumération sans vrai lien logique." },
-          { texte: "Les stoïciens, eux aussi, parlent de la souffrance.", pourquoi: "C'est vrai, mais ça ne dit rien de leur position ni de la différence avec Épicure." }
+          { texte: "Contrairement à Épicure, qui voit la douleur comme un mal à gérer, les stoïciens la jugent indifférente, puisqu'elle ne dépend pas de nous.", bon: true, pourquoi: "« Contrairement à » montre la différence, « puisque » donne la raison." },
+          { texte: "Comme Épicure, les stoïciens considèrent la douleur comme un mal, mais ils pensent qu'on peut la rendre indifférente par la pensée.", pourquoi: "Pour les stoïciens, la douleur n'est pas un mal du tout. La comparaison est fausse." },
+          { texte: "De plus, les stoïciens parlent eux aussi de la souffrance, mais d'une manière assez différente d'Épicure.", pourquoi: "« De plus » ne montre pas d'opposition, et « assez différente » ne dit pas en quoi." }
         ]
       },
       {
         partie: "Paragraphe 3 : ta position",
         question: "Quelle critique est la plus solide ?",
         choix: [
-          { texte: "On ne choisit pas toujours nos émotions : une personne en dépression ne peut pas simplement décider de juger sa situation autrement. La souffrance psychologique n'est pas toujours une question d'opinion.", bon: true, pourquoi: "C'est une critique vue en classe (« sommes-nous libres de choisir nos émotions ? »), avec un exemple concret." },
-          { texte: "Ils ont tort parce que la souffrance, c'est triste.", pourquoi: "Ce n'est pas un argument." },
-          { texte: "Épicure a raison parce qu'il est plus connu.", pourquoi: "La popularité ne prouve rien (c'est un sophisme)." }
+          { texte: "On ne choisit pas toujours nos émotions : une personne en dépression ne peut pas simplement décider de juger sa situation autrement.", bon: true, pourquoi: "C'est une critique vue en classe, avec un exemple concret." },
+          { texte: "Épicure se contredit, car il dit que la douleur est un mal tout en affirmant qu'on peut être heureux en souffrant.", pourquoi: "Ce n'est pas une contradiction : il explique que la douleur se supporte et se compense. Cette critique ne tient pas." },
+          { texte: "La souffrance peut être utile, puisqu'elle nous avertit d'un danger, comme la douleur d'une brûlure.", pourquoi: "C'est vrai, mais ça ne répond pas à la question : peut-on être heureux en souffrant ?" }
         ]
       }
     ],
@@ -948,36 +954,36 @@ const sujets = [
         partie: "Paragraphe 1 : Épicure",
         question: "Quelle est la nuance importante à faire sur Épicure ?",
         choix: [
-          { texte: "Épicure ne croit pas au destin (le monde est fait d'atomes sans plan, nous sommes libres), mais il accepte les souffrances inévitables et la mort, qu'il apprend à ne pas craindre.", bon: true, pourquoi: "Bonne nuance : Épicure n'est pas fataliste comme les stoïciens, mais il prône une forme d'acceptation de l'inévitable." },
-          { texte: "Épicure pense que tout est déterminé par le destin.", pourquoi: "Non, c'est le contraire : il répond à Hégésias que notre vie n'est pas prédéterminée par la fortune." },
-          { texte: "Épicure pense qu'il faut tout changer pour avoir plus de plaisir.", pourquoi: "Non, il veut plutôt limiter ses désirs." }
+          { texte: "Épicure ne croit pas au destin (le monde est fait d'atomes, sans plan), mais il accepte les souffrances inévitables et la mort, qu'il apprend à ne pas craindre.", bon: true, pourquoi: "Bonne nuance : il n'est pas fataliste, mais il accepte l'inévitable." },
+          { texte: "Épicure pense, comme les stoïciens, que tout est déterminé, mais il en conclut qu'il faut profiter du plaisir présent.", pourquoi: "Épicure n'est pas déterministe : il répond à Hégésias que notre vie n'est pas décidée d'avance." },
+          { texte: "Épicure pense que nous sommes libres, donc qu'il ne faut accepter aucune souffrance, puisqu'on peut toujours l'éviter.", pourquoi: "Piège : il reconnaît que certaines souffrances sont inévitables, et il apprend à les supporter." }
         ]
       },
       {
         partie: "Paragraphe 2 : les stoïciens",
         question: "Quel lien avec la physique stoïcienne explique leur position ?",
         choix: [
-          { texte: "Le cosmos est un être rationnel, beau et bon, où tout est déterminé et justifié. Résister au destin est donc inutile et même déraisonnable.", bon: true, pourquoi: "Excellent : tu montres que l'éthique (accepter) vient de la physique (déterminisme, providence)." },
-          { texte: "Le monde est fait d'atomes et de vide.", pourquoi: "C'est la physique d'Épicure." },
-          { texte: "On ne peut rien savoir sur le cosmos.", pourquoi: "C'est la position sceptique." }
+          { texte: "Le cosmos est un être rationnel et bon, où tout est déterminé et justifié : résister au destin est donc inutile et déraisonnable.", bon: true, pourquoi: "Excellent : l'éthique (accepter) vient de la physique (déterminisme, providence)." },
+          { texte: "Le cosmos est fait d'atomes qui bougent sans but : il est donc inutile de vouloir le contrôler.", pourquoi: "C'est la physique d'Épicure." },
+          { texte: "Le cosmos est rationnel, mais les humains peuvent en changer le cours grâce à leur raison.", pourquoi: "C'est contraire au fatalisme stoïcien : on ne peut pas changer ce qui arrive." }
         ]
       },
       {
         partie: "Paragraphe 2 : les stoïciens",
         question: "Quelle citation est la plus pertinente ici ?",
         choix: [
-          { texte: "« Le destin guide celui qui l'accepte, il traîne celui qui lui résiste. » (Sénèque)", bon: true, pourquoi: "Parfaite pour ce sujet : elle résume l'idée qu'il vaut mieux accepter que résister." },
-          { texte: "« La mort n'est rien pour nous. » (Épicure)", pourquoi: "Mauvais philosophe et pas le bon sujet." },
-          { texte: "« Je cherche un homme. » (Diogène)", pourquoi: "Diogène est un cynique et la citation n'a pas de lien avec le sujet." }
+          { texte: "« Le destin guide celui qui l'accepte, il traîne celui qui lui résiste. » (Sénèque)", bon: true, pourquoi: "Parfaite ici : elle parle directement d'accepter son destin." },
+          { texte: "« Ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont. » (Épictète)", pourquoi: "Bonne citation stoïcienne, mais elle porte sur nos opinions. Celle de Sénèque parle directement d'accepter ce qu'on ne peut pas changer." },
+          { texte: "« I am no longer accepting the things I cannot change. I am changing the things I cannot accept. » (Angela Davis)", pourquoi: "C'est une critique des stoïciens : garde-la pour ton 3e paragraphe." }
         ]
       },
       {
         partie: "Paragraphe 3 : ta position",
         question: "Quel argument critique fonctionne le mieux ?",
         choix: [
-          { texte: "Si tout le monde acceptait ce qui semble impossible à changer, aucun progrès social n'aurait eu lieu. Comme le dit Angela Davis, il faut parfois changer les choses qu'on ne peut pas accepter.", bon: true, pourquoi: "C'est la critique du progrès vue en classe, avec une citation pertinente." },
-          { texte: "Les stoïciens ont tort parce que le plaisir est le seul bien.", pourquoi: "Hors sujet." },
-          { texte: "Accepter, c'est plate.", pourquoi: "Niveau de langage familier, et ce n'est pas un argument." }
+          { texte: "Si tout le monde acceptait ce qui semble impossible à changer, aucun progrès social n'aurait eu lieu : il faut parfois refuser l'inacceptable.", bon: true, pourquoi: "C'est la critique du progrès vue en classe." },
+          { texte: "Accepter ce qu'on ne peut pas changer est sage, puisque lutter contre l'impossible ne fait que créer de la souffrance.", pourquoi: "C'est un bon argument, mais il APPUIE les stoïciens. La question demande une critique." },
+          { texte: "Il est impossible de tout accepter, car notre instinct de conservation nous pousse naturellement à résister.", pourquoi: "Faible : les stoïciens disent eux-mêmes que l'instinct de conservation est naturel, sans l'opposer à l'acceptation." }
         ]
       }
     ],
@@ -993,72 +999,72 @@ const ecriture = [
     contexte: "Tu veux présenter la thèse d'Épicure sur le plaisir.",
     question: "Quelle phrase est la meilleure ?",
     choix: [
-      { texte: "Selon Épicure, le plaisir est le seul bien recherché pour lui-même, mais il doit être modéré pour mener à l'ataraxie.", bon: true, pourquoi: "Claire, précise, et elle utilise le vocabulaire philosophique (ataraxie)." },
-      { texte: "Épicure il dit que le plaisir c'est super important, genre c'est la chose la plus importante.", pourquoi: "Niveau de langage trop familier (« il dit », « genre »), et c'est imprécis." },
-      { texte: "Épicure est un philosophe très connu qui a parlé du plaisir et qui pense que c'est bien.", pourquoi: "Trop vague. Ça ne dit pas vraiment ce qu'Épicure pense." }
+      { texte: "Selon Épicure, le plaisir est le seul bien recherché pour lui-même, mais il doit être modéré pour mener à l'ataraxie.", bon: true, pourquoi: "Claire, précise et nuancée." },
+      { texte: "Selon Épicure, il faut rechercher tous les plaisirs, car le plaisir est le seul bien recherché pour lui-même.", pourquoi: "Imprécis : Épicure ne veut pas qu'on recherche TOUS les plaisirs." },
+      { texte: "Épicure est un philosophe hédoniste, c'est-à-dire qu'il accorde une grande importance au plaisir dans sa philosophie.", pourquoi: "Bien écrit, mais trop vague : on ne sait pas vraiment ce qu'il pense du plaisir." }
     ]
   },
   {
     contexte: "Tu veux relier deux idées : les stoïciens pensent qu'on ne contrôle pas les événements, et ils pensent que la douleur est indifférente.",
     question: "Quelle formulation montre le meilleur lien ?",
     choix: [
-      { texte: "Puisque les événements ne dépendent pas de nous, les stoïciens considèrent que la douleur qu'ils causent est indifférente.", bon: true, pourquoi: "« Puisque » montre que la 2e idée découle de la 1re. Le lien logique est clair." },
-      { texte: "Premièrement, on ne contrôle pas les événements. Deuxièmement, la douleur est indifférente.", pourquoi: "C'est le « mauvais » exemple du prof : une liste, sans lien logique." },
-      { texte: "Les stoïciens disent qu'on ne contrôle pas les événements. La douleur est indifférente.", pourquoi: "Deux phrases juxtaposées : le lecteur ne voit pas pourquoi elles vont ensemble." }
+      { texte: "Puisque les événements ne dépendent pas de nous, les stoïciens jugent que la douleur qu'ils causent est indifférente.", bon: true, pourquoi: "« Puisque » montre que la 2e idée découle de la 1re." },
+      { texte: "Les stoïciens jugent que la douleur est indifférente ; de plus, ils pensent que les événements ne dépendent pas de nous.", pourquoi: "« De plus » ajoute une idée, mais ne montre pas que l'une explique l'autre." },
+      { texte: "Les stoïciens jugent que la douleur est indifférente, donc les événements ne dépendent pas de nous.", pourquoi: "Le lien est à l'envers : c'est parce que les événements ne dépendent pas de nous que la douleur est indifférente." }
     ]
   },
   {
     contexte: "Tu veux montrer une différence entre Épicure et les stoïciens sur la douleur.",
     question: "Quelle phrase est la meilleure ?",
     choix: [
-      { texte: "Alors qu'Épicure considère la douleur comme un véritable mal qu'il faut apprendre à gérer, les stoïciens la jugent indifférente, puisqu'elle ne dépend pas de nous.", bon: true, pourquoi: "« Alors que » oppose les deux positions, et « puisque » justifie celle des stoïciens. C'est précis et bien lié." },
-      { texte: "Épicure et les stoïciens ne sont pas d'accord sur la douleur.", pourquoi: "Vrai, mais ça ne dit pas en quoi ils ne sont pas d'accord." },
-      { texte: "Épicure dit que la douleur c'est mal mais les stoïciens disent que non.", pourquoi: "Langage familier, et pas d'explication du pourquoi." }
+      { texte: "Alors qu'Épicure voit la douleur comme un mal qu'on peut apprendre à supporter, les stoïciens la jugent indifférente, puisqu'elle ne dépend pas de nous.", bon: true, pourquoi: "« Alors que » oppose, « puisque » justifie." },
+      { texte: "Épicure et les stoïciens s'opposent sur la douleur : le premier la juge indifférente, alors que les seconds la voient comme un vrai mal.", pourquoi: "Bien construit, mais les positions sont inversées !" },
+      { texte: "Comme Épicure, les stoïciens pensent que la douleur est facile à supporter, puisqu'elle ne dépend pas de nous.", pourquoi: "« Comme Épicure » crée un faux rapprochement : leurs raisons sont très différentes." }
     ]
   },
   {
     contexte: "Le critère d'« appropriation » demande que tes exemples s'éloignent des notes de cours.",
     question: "Quel exemple montre le mieux que tu as compris les désirs vains d'Épicure ?",
     choix: [
-      { texte: "Un influenceur qui gagne 10 000 abonnés veut tout de suite en avoir 100 000, puis un million : il n'est jamais satisfait.", bon: true, pourquoi: "Exemple original, actuel, et qui illustre parfaitement un désir infini et « en mouvement »." },
-      { texte: "Les désirs vains sont infinis et en mouvement.", pourquoi: "Ce n'est pas un exemple, c'est la définition recopiée des notes." },
-      { texte: "Manger quand on a faim.", pourquoi: "C'est un exemple de désir naturel et nécessaire, pas d'un désir vain !" }
+      { texte: "Un influenceur qui gagne 10 000 abonnés veut tout de suite en avoir 100 000, puis un million : il n'est jamais satisfait.", bon: true, pourquoi: "Original, actuel, et ça montre un désir infini et « en mouvement »." },
+      { texte: "Une personne qui veut un manteau chaud pour l'hiver, même si elle en a déjà un vieux.", pourquoi: "C'est un désir pour le confort, limité : une fois comblé, il disparaît." },
+      { texte: "Une personne qui reprend du gâteau au chocolat alors qu'elle n'a plus vraiment faim.", pourquoi: "C'est un excès d'un plaisir naturel. Un désir vain se reconnaît à ce qu'il est infini et en appelle toujours d'autres." }
     ]
   },
   {
     contexte: "Tu commences ton paragraphe 3 (ta position).",
     question: "Quelle phrase d'ouverture est la meilleure ?",
     choix: [
-      { texte: "Malgré la force de l'argument stoïcien, il semble difficile d'accepter que nous puissions choisir toutes nos émotions.", bon: true, pourquoi: "Elle reconnaît la force de l'adversaire (dialectique !) et annonce clairement la critique." },
-      { texte: "Moi je pense que les stoïciens ont tort.", pourquoi: "Trop familier et pas nuancé. On ne sait pas sur quoi ils auraient tort." },
-      { texte: "Il y a beaucoup de choses à dire sur ce sujet très intéressant.", pourquoi: "Phrase vide qui ne sert à rien (critère de concision)." }
+      { texte: "Malgré la force de l'argument stoïcien, il semble difficile d'admettre que nous puissions choisir toutes nos émotions.", bon: true, pourquoi: "Elle reconnaît la force de l'adversaire et annonce clairement la critique." },
+      { texte: "Les stoïciens ont tort de penser que nous pouvons choisir nos émotions, comme le montrent plusieurs exemples.", pourquoi: "Pas assez nuancé, et « plusieurs exemples » reste vague." },
+      { texte: "Après avoir présenté Épicure et les stoïciens, il est maintenant temps de donner mon opinion sur la question.", pourquoi: "Ça annonce le paragraphe sans rien dire (critère de concision)." }
     ]
   },
   {
     contexte: "Dans ton introduction, tu dois écrire le « sujet posé » pour la question : « Le bonheur dépend-il de nous ? »",
     question: "Quel sujet posé est le meilleur ?",
     choix: [
-      { texte: "On pense souvent que le bonheur dépend de ce qui nous arrive : réussir, être en santé, être aimé. Pourtant, deux personnes qui vivent la même situation peuvent réagir de façon complètement différente, ce qui suggère que notre attitude joue aussi un rôle.", bon: true, pourquoi: "Il présente une réponse intuitive, puis explique pourquoi elle ne suffit pas. C'est exactement la consigne du sujet posé." },
-      { texte: "Dans cette dissertation, nous allons parler d'Épicure et des stoïciens.", pourquoi: "Ça, c'est un sujet divisé (et assez faible)." },
-      { texte: "Depuis toujours, les humains cherchent le bonheur.", pourquoi: "C'est un début de sujet amené, et c'est très général (le fameux « depuis la nuit des temps »)." }
+      { texte: "On pense souvent que le bonheur dépend de ce qui nous arrive. Pourtant, deux personnes qui vivent la même situation peuvent réagir très différemment.", bon: true, pourquoi: "Une réponse intuitive, puis pourquoi elle ne suffit pas : c'est la consigne du sujet posé." },
+      { texte: "Le bonheur est une question importante, car tout le monde veut être heureux, et les philosophes en parlent depuis l'Antiquité.", pourquoi: "Ça explique l'importance de la question : c'est un sujet amené." },
+      { texte: "On pense souvent que le bonheur dépend de nous. Épicure est d'accord, mais les stoïciens pensent qu'il n'en dépend qu'en partie.", pourquoi: "Ça présente déjà les réponses des philosophes au lieu d'expliquer la difficulté." }
     ]
   },
   {
     contexte: "Tu veux citer Épictète dans ton paragraphe.",
     question: "Quelle intégration de citation est la meilleure ?",
     choix: [
-      { texte: "Comme l'affirme Épictète, « ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont ». Autrement dit, notre souffrance vient de notre façon de juger les événements.", bon: true, pourquoi: "La citation est introduite, puis expliquée dans tes mots (« autrement dit »). Une citation doit toujours être expliquée !" },
-      { texte: "« Ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont. »", pourquoi: "Une citation lancée sans introduction ni explication. Le prof ne sait pas si tu l'as comprise." },
-      { texte: "Épictète a dit une phrase connue sur les opinions.", pourquoi: "Trop vague : on ne sait pas ce qu'il dit." }
+      { texte: "Comme l'affirme Épictète, « ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont ». Autrement dit, notre souffrance vient de notre façon de juger.", bon: true, pourquoi: "La citation est introduite, puis expliquée dans tes mots." },
+      { texte: "Comme l'affirme Épictète, « ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont ». Cette citation résume bien la pensée stoïcienne.", pourquoi: "La citation n'est pas expliquée : « résume bien » ne montre pas que tu l'as comprise." },
+      { texte: "Épictète affirme que ce sont les choses elles-mêmes qui nous troublent, et non nos opinions. Autrement dit, notre souffrance vient des événements.", pourquoi: "La citation est inversée !" }
     ]
   },
   {
     contexte: "Tu veux expliquer le mot « ataraxie » dans ta dissertation.",
     question: "Quelle définition est la meilleure ?",
     choix: [
-      { texte: "L'ataraxie, c'est-à-dire l'absence de trouble dans l'âme, est pour Épicure le plus grand des plaisirs.", bon: true, pourquoi: "Le terme est défini directement dans la phrase (« c'est-à-dire ») et relié à la théorie." },
-      { texte: "L'ataraxie est un concept important.", pourquoi: "On ne sait toujours pas ce que ça veut dire." },
-      { texte: "L'ataraxie, c'est quand on est content.", pourquoi: "Imprécis : l'ataraxie, ce n'est pas la joie, c'est l'absence de trouble." }
+      { texte: "L'ataraxie, c'est-à-dire l'absence de trouble dans l'âme, est pour Épicure le plus grand des plaisirs.", bon: true, pourquoi: "Le terme est défini directement, et correctement." },
+      { texte: "L'ataraxie, c'est-à-dire l'indifférence face à tout ce qui arrive, est pour Épicure le plus grand des plaisirs.", pourquoi: "L'indifférence, c'est plutôt les stoïciens et les sceptiques. L'ataraxie, c'est l'absence de trouble." },
+      { texte: "L'ataraxie, c'est-à-dire l'absence de douleur dans le corps, est pour Épicure le plus grand des plaisirs.", pourquoi: "L'ataraxie concerne l'âme, pas le corps." }
     ]
   }
 ];
