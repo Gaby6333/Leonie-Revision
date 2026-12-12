@@ -1,0 +1,44 @@
+details summary {
+  font-family: var(--titre);
+  font-weight: 700;
+  font-size: 17px;
+  cursor: pointer;
+  color: var(--fonce);
+}
+
+details[open] summary {
+  margin-bottom: 10px;
+}
+
+.carte.image {
+  display: block;
+  padding: 8px;
+}
+
+.carte.image img {
+  width: 100%;
+  display: block;
+  border-radius: 14px;
+}
+
+.carte table {
+  font-size: 13px;
+}
+
+.deux-boutons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.deux-boutons .bouton {
+  margin: 0;
+}
+
+.bloc.pale .bloc-haut {
+  color: var(--vert);
+}
+
+.bloc.pale .bloc-texte {
+  color: var(--gris);
+}
