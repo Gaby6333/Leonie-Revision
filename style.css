@@ -530,3 +530,11 @@ tr td:first-child {
   border-radius: 999px;
   margin-top: 4px;
 }
+
+.lien-autre {
+  display: block;
+  text-align: center;
+  margin-top: 24px;
+  font-size: 14px;
+  color: var(--gris);
+}

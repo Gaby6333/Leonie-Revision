@@ -106,6 +106,7 @@ function accueil() {
         <span><b>Bien écrire</b><span class="bloc-score vert">${scoreEcriture} / ${ecriture.length}</span></span>
       </a>
     </div>
+    <a class="lien-autre" href="dev-distribue/">Cours de développement distribué →</a>
   `);
 }
 
