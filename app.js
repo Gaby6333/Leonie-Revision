@@ -107,6 +107,7 @@ function accueil() {
       </a>
     </div>
     <a class="lien-autre" href="dev-distribue/">Cours de développement distribué →</a>
+    <a class="lien-autre" href="domotique/">Cours de domotique →</a>
   `);
 }
 

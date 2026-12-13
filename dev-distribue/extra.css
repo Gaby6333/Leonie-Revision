@@ -42,3 +42,30 @@ details[open] summary {
 .bloc.pale .bloc-texte {
   color: var(--gris);
 }
+
+.onglets {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 5px;
+  margin-bottom: 18px;
+  background: #fff;
+  border-radius: 999px;
+  box-shadow: 0 1px 0 rgba(11, 61, 44, 0.08);
+}
+
+.onglets a {
+  text-align: center;
+  padding: 10px 8px;
+  border-radius: 999px;
+  font-family: var(--titre);
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--gris);
+  text-decoration: none;
+}
+
+.onglets a.actif {
+  background: var(--fonce);
+  color: #fff;
+}

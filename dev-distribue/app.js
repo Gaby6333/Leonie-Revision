@@ -71,6 +71,10 @@ function accueil() {
   }
 
   afficher(`
+    <nav class="onglets">
+      <a href="../dev-distribue/" class="actif">Dev distribué</a>
+      <a href="../domotique/">Domotique</a>
+    </nav>
     <h1 class="grand-titre">Examen final,<br>on <span class="surligne">révise</span> ?</h1>
 
     <div class="bento">
